@@ -528,5 +528,23 @@
    "instagram_hata": "Graph API hatası 400: {\"error\":{\"message\":\"Media ID is not available\",\"code\":9007,\"type\":\"OAuthException\",\"error_subcode\":2207027,\"is_transient\":false,\"error_user_msg\":\"Die Medien können noch nicht veröffentlicht werden. Bitte warte noch einen Moment.\",\"error_user_title\":\"Kann nicht veröffentlicht w",
    "facebook": "1887265839267126"
   }
+ },
+ "tandir-2026-11-30": {
+  "gonderi": {
+   "zaman": "2026-11-30T10:00:57+00:00",
+   "facebook": "133738750106746_1830212192250557",
+   "instagram": "18141427936655093"
+  },
+  "reels": {
+   "zaman": "2026-11-30T10:00:57+00:00",
+   "facebook": "1608624984401052",
+   "instagram": "18184672261440959"
+  },
+  "story": {
+   "zaman": "2026-11-30T10:00:57+00:00",
+   "yukleme": "1830214262250350",
+   "instagram": "18089028152326954",
+   "facebook": "2679926995807039"
+  }
  }
 }
