@@ -4,7 +4,7 @@ on:
   schedule:
     # Her saat 25 geçe (Viyana 07:25–22:25 yaz / 06:25–21:25 kış): sonraki 35 dk içinde reklam varsa
     # reklam.py tam saatini bekleyip paylaşır. Yoksa tarayıcı kurulmadan hemen biter.
-    - cron: "25 5-20 * * *"
+    - cron: "27 5-20 * * *"
   push:
     branches: [main]
     paths:

@@ -72,6 +72,10 @@ ZAMANLAMALAR = {
     "45 17,18 * * 0": "haftalik",    # pazar 19:45 Viyana: "Vorarlberg'de bu hafta" karuseli
     "45 17,18 * * 3": "rehber",      # çarşamba 19:45 Viyana: "Bilmeniz gerekenler" karuseli
     "5 9,10 * * 0": "ozet",          # pazar 11:05 Viyana: "Avusturya'da bu hafta" özet videosu
+    # 1.12.2026: GitHub yoğun dakikalarda (:00/:15/:30) zamanlanmış görevleri atlıyordu → birkaç dakika kaydırıldı
+    "3 6-20 * * *": "saat",
+    "33 6-20 * * *": "bucuk",
+    "17 5-20 * * *": "video",
 }
 CALISMA_TURU = os.getenv("RUN_SLOT") or ZAMANLAMALAR.get(os.getenv("SCHEDULE", ""), "saat")
 if os.getenv("JOB", "normal") in ("haftalik", "rehber", "ozet"):   # elle çalıştırma
