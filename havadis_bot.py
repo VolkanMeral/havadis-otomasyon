@@ -592,14 +592,17 @@ def _yukle(adres, dosya):
         "Authorization": f"OAuth {PAGE_TOKEN}", "offset": "0", "file_size": str(len(veri))}))
 
 
-def instagram_video(video, tur, metin=None):
-    """tur: 'REELS' (akış) veya 'STORIES' (hikâye)."""
+def instagram_video(video, tur, metin=None, kapak_url=None):
+    """tur: 'REELS' (akış) veya 'STORIES' (hikâye). kapak_url: Reels için hazır kapak görselinin herkese açık adresi."""
     veri = {"media_type": tur, "upload_type": "resumable", "access_token": PAGE_TOKEN}
     if metin:
         veri["caption"] = metin
     if tur == "REELS":
         veri["share_to_feed"] = "true"
-        veri["thumb_offset"] = "4500"  # kapak: 4,5. saniye (tüm yazılar görünür), ilk kare karanlık
+        if kapak_url:
+            veri["cover_url"] = kapak_url
+        else:
+            veri["thumb_offset"] = "4500"  # kapak: 4,5. saniye (tüm yazılar görünür), ilk kare karanlık
     kap = kontrol(HTTP.post(graph(f"{IG_USER_ID}/media"), data=veri, timeout=60))
     adres = kap.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{GRAPH_VERSION}/{kap['id']}"
     _yukle(adres, video)

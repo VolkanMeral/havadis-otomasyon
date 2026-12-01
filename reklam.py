@@ -351,13 +351,13 @@ def ig_gorsel(adres, metin, etiket=None):
     return gonder(False)
 
 
-def ig_video_tekrarli(video, tur, metin=None, deneme=3, bekle=30):
+def ig_video_tekrarli(video, tur, metin=None, deneme=3, bekle=30, kapak_url=None):
     """Instagram video yüklemesi ara sıra 'ProcessingFailedError' veriyor; ikinci denemede genelde geçiyor.
     Her denemede yeni bir medya kabı açılır, bu yüzden çift paylaşım olmaz."""
     import time
     for i in range(deneme):
         try:
-            return bot.instagram_video(video, tur, metin)
+            return bot.instagram_video(video, tur, metin, kapak_url=kapak_url)
         except Exception as e:
             if i == deneme - 1 or "ProcessingFailed" not in str(e):
                 raise
@@ -400,7 +400,11 @@ def reklam_isle(r, turler, durum):
             hazir["gonderi"] = [hazirla(k, os.path.join(klasor, f"karusel-{i + 1}.jpg")) for i, k in enumerate(kaynak)]
         else:
             hazir["gonderi"] = [tek_gorsel(kaynak[0], os.path.join(klasor, "gonderi.jpg"))]
-    if "reels" in turler:
+    if "reels" in turler and r.get("reels_video"):
+        # Firmanın hazır dikey videosu; kapak olarak firmanın kapak görseli (yoksa videodan bir kare)
+        hazir["reels"] = (os.path.join(KOK, r["reels_video"]),
+                          os.path.join(KOK, r["reels_kapak"]) if r.get("reels_kapak") else None)
+    elif "reels" in turler:
         reels_kaynak = [os.path.join(KOK, g) for g in r.get("reels_gorseller", [])] or kaynak[:1]
         hazir["reels"] = reels_uret(r, reels_kaynak, os.path.join(klasor, "reels.mp4"))
     if "story" in turler and r.get("story_video"):
@@ -451,7 +455,13 @@ def reklam_isle(r, turler, durum):
         video, kapak = hazir["reels"]
         dene("reels", "facebook", lambda: bot.facebook_reel(video, fb_metin(r), kapak))
         if bot.IG_USER_ID:
-            dene("reels", "instagram", lambda: ig_video_tekrarli(video, "REELS", r["metin"]))
+            kapak_url = None
+            if r.get("reels_kapak") and kapak:
+                try:
+                    kapak_url = fb_gizli_foto(kapak)[1]
+                except Exception as e:
+                    log("Reels kapağı yüklenemedi, videodan kare kullanılacak:", e)
+            dene("reels", "instagram", lambda: ig_video_tekrarli(video, "REELS", r["metin"], kapak_url=kapak_url))
 
     if "story_video" in hazir:
         video = hazir["story_video"]
