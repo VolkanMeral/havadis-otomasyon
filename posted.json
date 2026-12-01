@@ -1,13 +1,5 @@
 [
  {
-  "link": "https://havadis.at/haber/avrupada-bomba-alarmi-h56639.html",
-  "baslik": "Avrupa’da Bomba Alarmı!",
-  "tur": "gorsel",
-  "zaman": "2026-11-07T14:07:41+00:00",
-  "facebook": "133738750106746_1800768055194971",
-  "instagram": "18126920312475094"
- },
- {
   "link": "https://havadis.at/haber/ayni-urun-farkli-fiyat-avusturyada-alisveris-daha-pahali-h56631.html",
   "baslik": "Aynı Ürün, Farklı Fiyat: Avusturya’da Alışveriş Daha Pahalı",
   "tur": "video",
@@ -5011,5 +5003,15 @@
   "instagram": "18214170997318179",
   "instagram_story": "17985590606913010",
   "facebook_story": "1143640718261740"
+ },
+ {
+  "link": "https://havadis.at/haber/vorarlbergde-issizlik-artiyor-55-yas-uzerindekiler-is-bulmakta-zorlaniyor-h57208.html",
+  "baslik": "Vorarlberg’de işsizlik artıyor: 55 yaş üzerindekiler iş bulmakta zorlanıyor",
+  "tur": "gorsel",
+  "zaman": "2026-12-01T20:35:01+00:00",
+  "facebook": "133738750106746_1832058095399300",
+  "instagram": "18182363110403094",
+  "instagram_story": "18202175212343600",
+  "facebook_story": "1489078666501414"
  }
 ]
