@@ -359,8 +359,14 @@ def ig_video_tekrarli(video, tur, metin=None, deneme=3, bekle=30, kapak_url=None
         try:
             return bot.instagram_video(video, tur, metin, kapak_url=kapak_url)
         except Exception as e:
-            if i == deneme - 1 or "ProcessingFailed" not in str(e):
+            if "ProcessingFailed" not in str(e):
                 raise
+            if i == deneme - 1:
+                if not kapak_url:
+                    raise
+                log("Özel kapakla işlenemedi, videodan kare ile son kez deneniyor.")
+                time.sleep(bekle)
+                return bot.instagram_video(video, tur, metin)
             log(f"Instagram video işlenemedi ({i + 1}. deneme), {bekle} sn sonra tekrar deneniyor.")
             time.sleep(bekle)
 
@@ -453,8 +459,10 @@ def reklam_isle(r, turler, durum):
 
     if "reels" in turler:
         video, kapak = hazir["reels"]
-        dene("reels", "facebook", lambda: bot.facebook_reel(video, fb_metin(r), kapak))
-        if bot.IG_USER_ID:
+        platformlar = r.get("platformlar", ["facebook", "instagram"])
+        if "facebook" in platformlar:
+            dene("reels", "facebook", lambda: bot.facebook_reel(video, fb_metin(r), kapak))
+        if bot.IG_USER_ID and "instagram" in platformlar:
             kapak_url = None
             if r.get("reels_kapak") and kapak:
                 try:
