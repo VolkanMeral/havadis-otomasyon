@@ -19,6 +19,13 @@ def gh(*a):
     return subprocess.run(["gh", *a], capture_output=True, text=True)
 
 
+def dispatch(is_akisi, girdi=None):
+    arg = ["api", "-X", "POST", f"repos/{REPO}/actions/workflows/{is_akisi}/dispatches", "-f", "ref=main"]
+    for k, v in (girdi or {}).items():
+        arg += ["-f", f"inputs[{k}]={v}"]
+    return gh(*arg)
+
+
 def son_zamanlanmis(is_akisi, dakika=10):
     r = gh("api", f"repos/{REPO}/actions/workflows/{is_akisi}/runs?per_page=5&event=schedule")
     try:
@@ -34,10 +41,7 @@ def baslat(is_akisi, **girdi):
     if son_zamanlanmis(is_akisi):
         print(f"{is_akisi} {girdi}: GitHub zaten başlattı, atlandı", flush=True)
         return
-    arg = ["workflow", "run", is_akisi, "-R", REPO]
-    for k, v in girdi.items():
-        arg += ["-f", f"{k}={v}"]
-    r = gh(*arg)
+    r = dispatch(is_akisi, girdi)
     print(f"{dt.datetime.now(VIYANA):%H:%M} {is_akisi} {girdi}: {'başlatıldı' if r.returncode == 0 else r.stderr.strip()}", flush=True)
 
 
@@ -64,5 +68,5 @@ while time.time() - bas < SURE:
             baslat("paylas.yml", dry_run="0", slot="ozet")
     time.sleep(20)
 
-r = gh("workflow", "run", "zamanlayici.yml", "-R", REPO)
+r = dispatch("zamanlayici.yml")
 print("Kendini yeniden başlattı" if r.returncode == 0 else f"Yeniden başlatılamadı: {r.stderr}", flush=True)
