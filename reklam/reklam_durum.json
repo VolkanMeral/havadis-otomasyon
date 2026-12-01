@@ -572,5 +572,11 @@
    "zaman": "2026-12-01T19:12:29+00:00",
    "instagram_hata": "Graph API hatası 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
   }
+ },
+ "ruyahome-2026-12-01-ig2": {
+  "reels": {
+   "zaman": "2026-12-01T19:26:31+00:00",
+   "instagram": "17965331447998875"
+  }
  }
 }
