@@ -351,7 +351,7 @@ def ig_gorsel(adres, metin, etiket=None):
     return gonder(False)
 
 
-def ig_video_tekrarli(video, tur, metin=None, deneme=3, bekle=30, kapak_url=None):
+def ig_video_tekrarli(video, tur, metin=None, deneme=5, bekle=60, kapak_url=None):
     """Instagram video yüklemesi ara sıra 'ProcessingFailedError' veriyor; ikinci denemede genelde geçiyor.
     Her denemede yeni bir medya kabı açılır, bu yüzden çift paylaşım olmaz."""
     import time
