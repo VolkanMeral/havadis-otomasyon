@@ -80,7 +80,7 @@ ZAMANLAMALAR = {
 CALISMA_TURU = os.getenv("RUN_SLOT") or ZAMANLAMALAR.get(os.getenv("SCHEDULE", ""), "saat")
 if os.getenv("JOB", "normal") in ("haftalik", "rehber", "ozet"):   # elle çalıştırma
     CALISMA_TURU = os.getenv("JOB")
-ELLE = os.getenv("GITHUB_EVENT_NAME") == "workflow_dispatch"
+ELLE = os.getenv("GITHUB_EVENT_NAME") == "workflow_dispatch" and not os.getenv("RUN_SLOT")  # yedek zamanlayıcı = zamanlanmış gibi
 if CALISMA_TURU == "bucuk":
     PAYLASILACAK_KATEGORILER = {kat_norm(k) for k in
                                 os.getenv("HALF_HOUR_CATEGORIES", "Vorarlberg").split(",") if k.strip()}

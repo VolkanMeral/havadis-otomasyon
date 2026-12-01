@@ -41,6 +41,9 @@ on:
       tam_metin:
         description: "Link ile birlikte: 1 = Instagram'da haberin tam metni"
         default: "0"
+      slot:
+        description: "Yedek zamanlayıcı için: saat / bucuk / video / haftalik / rehber / ozet (elle boş bırakın)"
+        default: ""
       tiktok_kod:
         description: "TikTok'u bağlamak için: izin verdikten sonra açılan havadis.at adresinin TAMAMI (bir kez)"
         default: ""
@@ -75,6 +78,7 @@ jobs:
       AI_LABEL: ${{ vars.AI_LABEL || 'KI-unterstützt' }}
       SCHEDULE: ${{ github.event.schedule }}
       JOB: ${{ github.event_name == 'workflow_dispatch' && inputs.is || 'normal' }}
+      RUN_SLOT: ${{ github.event_name == 'workflow_dispatch' && inputs.slot || '' }}
       FORCE_VIDEO: ${{ github.event_name == 'workflow_dispatch' && inputs.video || '0' }}
       FORCE_LINK: ${{ github.event_name == 'workflow_dispatch' && inputs.link || '' }}
       FORCE_PHOTO: ${{ github.event_name == 'workflow_dispatch' && inputs.foto || '' }}

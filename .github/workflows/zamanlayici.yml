@@ -1,0 +1,25 @@
+name: Yedek zamanlayıcı (GitHub cron çalışmazsa)
+
+on:
+  workflow_dispatch:
+  # GitHub cron'u tekrar çalışırsa zincir koptuğunda kendiliğinden yeniden başlasın
+  schedule:
+    - cron: "41 */6 * * *"
+
+permissions:
+  actions: write
+  contents: read
+
+concurrency:
+  group: havadis-zamanlayici
+  cancel-in-progress: false
+
+jobs:
+  kalp:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 zamanlayici.py
+        env:
+          GH_TOKEN: ${{ github.token }}
