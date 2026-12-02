@@ -1,15 +1,5 @@
 [
  {
-  "link": "https://havadis.at/haber/vorarlbergi-sarsan-kopek-kasabi-hikyesi-h56656.html",
-  "baslik": "Vorarlberg’i Sarsan Köpek Kasabı Hikâyesi",
-  "tur": "gorsel",
-  "zaman": "2026-11-08T10:08:06+00:00",
-  "facebook": "133738750106746_1801757175096059",
-  "instagram": "18338557159272677",
-  "instagram_story": "18349853776253610",
-  "facebook_story": "981136298399608"
- },
- {
   "link": "https://havadis.at/haber/tirolde-korkunc-patlama-11-yasindaki-cocugun-parmaklari-koptu-h56657.html",
   "baslik": "Tirol’de Korkunç Patlama: 11 Yaşındaki Çocuğun Parmakları Koptu",
   "tur": "video",
@@ -5013,5 +5003,15 @@
   "instagram_story": "17936612787421895",
   "facebook_story": "1206474275141582",
   "youtube": "bvUH0oDWm80"
+ },
+ {
+  "link": "https://havadis.at/haber/vorarlbergde-kus-gribi-riski-yukseldi-h57198.html",
+  "baslik": "Vorarlberg’de kuş gribi riski yükseldi",
+  "tur": "gorsel",
+  "zaman": "2026-12-02T10:34:56+00:00",
+  "facebook": "133738750106746_1832687692003007",
+  "instagram_hata": "Graph API hatası 400: {\"error\":{\"message\":\"Media ID is not available\",\"code\":9007,\"type\":\"OAuthException\",\"error_subcode\":2207027,\"is_transient\":false,\"error_user_msg\":\"Die Medien können noch nicht veröffentlicht werden. Bitte warte noch einen Moment.\",\"error_user_title\":\"Kann nicht veröffentlicht w",
+  "instagram_story": "18098534864263808",
+  "facebook_story": "1168621725701477"
  }
 ]
