@@ -1,13 +1,5 @@
 [
  {
-  "link": "https://havadis.at/haber/isvicrede-polisten-kacis-faciaya-donustu-h56648.html",
-  "baslik": "İsviçre’de Polisten Kaçış Faciaya Dönüştü",
-  "tur": "gorsel",
-  "zaman": "2026-11-08T08:10:35+00:00",
-  "facebook": "133738750106746_1801653388439771",
-  "instagram": "18116619362024778"
- },
- {
   "link": "https://havadis.at/haber/vorarlbergi-sarsan-kopek-kasabi-hikyesi-h56656.html",
   "baslik": "Vorarlberg’i Sarsan Köpek Kasabı Hikâyesi",
   "tur": "gorsel",
@@ -5010,5 +5002,16 @@
   "instagram": "17983810827137589",
   "instagram_story": "18160994284474253",
   "facebook_story": "2672382416523514"
+ },
+ {
+  "link": "https://havadis.at/haber/viyanada-tuna-kanalindan-esrarengiz-otomobil-cikarildi-h57204.html",
+  "baslik": "Viyana’da Tuna Kanalı’ndan esrarengiz otomobil çıkarıldı",
+  "tur": "video",
+  "zaman": "2026-12-02T10:19:02+00:00",
+  "facebook_reel": "2224082245153101",
+  "instagram_reel": "18137182636817532",
+  "instagram_story": "17936612787421895",
+  "facebook_story": "1206474275141582",
+  "youtube": "bvUH0oDWm80"
  }
 ]
