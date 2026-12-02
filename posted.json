@@ -1,16 +1,5 @@
 [
  {
-  "link": "https://havadis.at/haber/tirolde-korkunc-patlama-11-yasindaki-cocugun-parmaklari-koptu-h56657.html",
-  "baslik": "Tirol’de Korkunç Patlama: 11 Yaşındaki Çocuğun Parmakları Koptu",
-  "tur": "video",
-  "zaman": "2026-11-08T10:19:39+00:00",
-  "facebook_reel": "1143326151478360",
-  "instagram_reel": "18100823972644696",
-  "instagram_story": "17919282387464058",
-  "facebook_story": "1449798133148378",
-  "youtube": "ahuf8oqWlB4"
- },
- {
   "link": "https://havadis.at/haber/vorarlbergde-demans-hastalari-icin-polise-ozel-egitim-h56655.html",
   "baslik": "Vorarlberg’de Demans Hastaları İçin Polise Özel Eğitim",
   "tur": "gorsel",
@@ -5013,5 +5002,15 @@
   "instagram_hata": "Graph API hatası 400: {\"error\":{\"message\":\"Media ID is not available\",\"code\":9007,\"type\":\"OAuthException\",\"error_subcode\":2207027,\"is_transient\":false,\"error_user_msg\":\"Die Medien können noch nicht veröffentlicht werden. Bitte warte noch einen Moment.\",\"error_user_title\":\"Kann nicht veröffentlicht w",
   "instagram_story": "18098534864263808",
   "facebook_story": "1168621725701477"
+ },
+ {
+  "link": "https://havadis.at/haber/a1-calisanlari-greve-gidiyor-viyanada-yollar-kapanacak-h57203.html",
+  "baslik": "A1 çalışanları greve gidiyor: Viyana’da yollar kapanacak",
+  "tur": "gorsel",
+  "zaman": "2026-12-02T11:05:13+00:00",
+  "facebook": "133738750106746_1832713208667122",
+  "instagram": "18105116486359704",
+  "instagram_story": "17954615304055533",
+  "facebook_story": "1473389811667628"
  }
 ]
