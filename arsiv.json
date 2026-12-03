@@ -1,21 +1,5 @@
 [
  {
-  "baslik": "Yeni Köprü Planı Höchst’ü Ayağa Kaldırdı!",
-  "link": "https://havadis.at/haber/yeni-kopru-plani-hochstu-ayaga-kaldirdi-h56868.html",
-  "ozet": "Avusturya ile İsviçre arasındaki Lustenau–Au Ren Köprüsü’nün yenilenmesi için planlanan geçici köprü, Vorarlberg’de tartışmalara yol açtı. Lustenau’nun trafik yükünün hafifletilmesi hedeflenirken Höchst, Hard ve Lauterach belediyeleri artan kamyon trafiğinden endişe ediyor. Höchst Belediye Başkanı Stefan Übelhör ise eyalet yönetimine sert tepki gösterdi.",
-  "kategori": "Vorarlberg",
-  "resim": "https://havadis.at/uploads/2026/11/18/110852_verkehrsstau-am-grenzkontrollpunkt.jpg",
-  "tarih": "2026-11-18T11:07:00+02:00"
- },
- {
-  "baslik": "Bregenz’de Kadın ve Erkeklere Ayrı Yüzme Kursları",
-  "link": "https://havadis.at/haber/bregenzde-kadin-ve-erkeklere-ayri-yuzme-kurslari-h56869.html",
-  "ozet": "Bregenz Belediyesi, yüzme bilmeyen yetişkinler için Aralık 2026’da uygun fiyatlı yüzme kursları başlatıyor. Kadınlar ve erkekler için ayrı düzenlenecek kurslara 16 yaşından itibaren katılım mümkün.",
-  "kategori": "Vorarlberg",
-  "resim": "https://havadis.at/uploads/2026/11/18/111855_schwimmtraining-mit-kickboards.jpg",
-  "tarih": "2026-11-18T11:10:00+02:00"
- },
- {
   "baslik": "Avusturya’da Korona Aşısında Gelir Farkı: Yüzde 50’ye Karşı Yüzde 79",
   "link": "https://havadis.at/haber/avusturyada-korona-asisinda-gelir-farki-yuzde-50ye-karsi-yuzde-79-h56870.html",
   "ozet": "Avusturya’da yaklaşık 7,3 milyon kişinin verilerinin incelendiği araştırma, koronavirüs aşılanma oranlarında gelir düzeyine göre büyük farklılıklar bulunduğunu ortaya koydu. Düşük gelir grubunda hatırlatma dozunu da yaptıranların oranı yüzde 50,1’de kalırken, yüksek gelir grubunda bu oran yüzde 78,9’a ulaştı.",
@@ -2966,5 +2950,29 @@
   "kategori": "Avrupa",
   "resim": "https://havadis.at/uploads/2026/12/03/100107_digitale-eu-grenzkontrolle-am-flughafen.jpg",
   "tarih": "2026-12-03T09:58:00+02:00"
+ },
+ {
+  "baslik": "Avusturya ekonomisi üçüncü çeyrekte yüzde 0,2 büyüdü",
+  "link": "https://havadis.at/haber/avusturya-ekonomisi-ucuncu-ceyrekte-yuzde-02-buyudu-h57239.html",
+  "ozet": "Avusturya ekonomisi, 2026 yılının üçüncü çeyreğinde bir önceki çeyreğe göre yüzde 0,2 büyüdü. Sanayi üretiminin bazı alanları, taşımacılık ve işletmelere yönelik hizmetler büyümeyi desteklerken, kuraklık ve yüksek sıcaklıklar tarım ile enerji üretimini olumsuz etkiledi.",
+  "kategori": "Avusturya",
+  "resim": "https://havadis.at/uploads/2026/12/03/100613_osterreichs-wirtschaft-im-aufschwung.jpg",
+  "tarih": "2026-12-03T10:02:00+02:00"
+ },
+ {
+  "baslik": "Almanya ile Avusturya arasında iş için taşınanlar daha fazla kazanıyor",
+  "link": "https://havadis.at/haber/almanya-ile-avusturya-arasinda-is-icin-tasinanlar-daha-fazla-kazaniyor-h57240.html",
+  "ozet": "Almanya ve Avusturya arasında iş nedeniyle taşınan çalışanların gelirleri önemli ölçüde artıyor. Yeni bir araştırmaya göre Avusturya’ya taşınan Alman çalışanlar yüzde 8, Almanya’ya taşınan Avusturyalılar ise yüzde 19 daha fazla kazanıyor.",
+  "kategori": "Almanya",
+  "resim": "https://havadis.at/uploads/2026/12/03/101009_reiseblick-uber-wien-bei-sonnenuntergang.jpg",
+  "tarih": "2026-12-03T10:07:00+02:00"
+ },
+ {
+  "baslik": "Dornbirn’de kış kampanyası: İlk 30 dakika ücretsiz",
+  "link": "https://havadis.at/haber/dornbirnde-kis-kampanyasi-ilk-30-dakika-ucretsiz-h57241.html",
+  "ozet": "Dornbirn’de VMOBIL Rad, kış aylarında bisiklet kullanımını teşvik etmek amacıyla yeni bir kampanya başlattı. Kayıtlı kullanıcılar, her yolculuğun ilk 30 dakikasında kiralık bisikletlerden ücretsiz yararlanabilecek.",
+  "kategori": "Vorarlberg",
+  "resim": "https://havadis.at/uploads/2026/12/03/101237_verschneites-vmobil-rad-am-stadtrand.jpg",
+  "tarih": "2026-12-03T10:11:00+02:00"
  }
 ]
