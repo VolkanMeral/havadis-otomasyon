@@ -1,14 +1,5 @@
 [
  {
-  "link": "https://havadis.at/haber/avrupada-72-saatten-10-gune-kadar-acil-durum-hazirligi-cagrisi-h56705.html",
-  "baslik": "Avrupa’da 72 Saatten 10 Güne Kadar Acil Durum Hazırlığı Çağrısı",
-  "tur": "video",
-  "zaman": "2026-11-10T15:20:13+00:00",
-  "facebook_reel": "1610485246993211",
-  "instagram_reel": "17900828343610738",
-  "youtube": "3ZTIJ721eLE"
- },
- {
   "link": "https://havadis.at/haber/finanzonlineda-yeni-donem-eski-sifreler-kaldiriliyor-h56701.html",
   "baslik": "FinanzOnline’da Yeni Dönem: Eski Şifreler Kaldırılıyor",
   "tur": "gorsel",
@@ -5010,5 +5001,13 @@
   "instagram": "18028379621928732",
   "instagram_story": "18380108617300633",
   "facebook_story": "1104653519243656"
+ },
+ {
+  "link": "https://havadis.at/haber/bilim-insanlarindan-dikkat-ceken-kesif-h57257.html",
+  "baslik": "Bilim insanlarından dikkat çeken keşif",
+  "tur": "gorsel",
+  "zaman": "2026-12-04T08:56:27+00:00",
+  "facebook": "133738750106746_1835041645100945",
+  "instagram_hata": "Graph API hatası 400: {\"error\":{\"message\":\"Media ID is not available\",\"code\":9007,\"type\":\"OAuthException\",\"error_subcode\":2207027,\"is_transient\":false,\"error_user_msg\":\"Die Medien können noch nicht veröffentlicht werden. Bitte warte noch einen Moment.\",\"error_user_title\":\"Kann nicht veröffentlicht w"
  }
 ]
