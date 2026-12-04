@@ -1,15 +1,5 @@
 [
  {
-  "link": "https://havadis.at/haber/finanzonlineda-yeni-donem-eski-sifreler-kaldiriliyor-h56701.html",
-  "baslik": "FinanzOnline’da Yeni Dönem: Eski Şifreler Kaldırılıyor",
-  "tur": "gorsel",
-  "zaman": "2026-11-10T16:10:41+00:00",
-  "facebook": "133738750106746_1804654598139650",
-  "instagram": "17897060187682719",
-  "instagram_story": "18115092796878799",
-  "facebook_story": "1893573254961804"
- },
- {
   "link": "https://havadis.at/haber/avusturyada-2500-emekliye-recete-ve-orf-muafiyeti-firsati-h56699.html",
   "baslik": "Avusturya’da 2.500 Emekliye Reçete ve ORF Muafiyeti Fırsatı",
   "tur": "video",
@@ -5009,5 +4999,14 @@
   "zaman": "2026-12-04T08:56:27+00:00",
   "facebook": "133738750106746_1835041645100945",
   "instagram_hata": "Graph API hatası 400: {\"error\":{\"message\":\"Media ID is not available\",\"code\":9007,\"type\":\"OAuthException\",\"error_subcode\":2207027,\"is_transient\":false,\"error_user_msg\":\"Die Medien können noch nicht veröffentlicht werden. Bitte warte noch einen Moment.\",\"error_user_title\":\"Kann nicht veröffentlicht w"
+ },
+ {
+  "link": "https://havadis.at/haber/almanyada-7-ton-opioid-ele-gecirildi-h57256.html",
+  "baslik": "Almanya’da 7 ton Opioid ele geçirildi",
+  "tur": "video",
+  "zaman": "2026-12-04T09:18:39+00:00",
+  "facebook_reel": "2565565997273396",
+  "instagram_reel": "18114932441601791",
+  "youtube": "mfSM1p0M0EY"
  }
 ]
