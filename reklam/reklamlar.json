@@ -1444,6 +1444,25 @@
     "gonderi",
     "story"
    ]
+  },
+  {
+   "id": "tandir-video-2026-12-07",
+   "firma": "Tandır Restaurant Lauterach",
+   "tarih": "2026-12-07",
+   "saat": "14:10",
+   "hemen": true,
+   "turler": [
+    "reels",
+    "story"
+   ],
+   "gorseller": [
+    "reklam/tandir-video/tandir-firin-kapak.jpg"
+   ],
+   "metin": "🔥 Tandır Restaurant’ta hamur elde açılıyor, harç bol bol seriliyor ve odun ateşinde, taş fırında pişiyor. Sıcacık, çıtır çıtır… tam da özlediğiniz o fırın lezzeti! 😋\n\nAfiyetle yemek için sizi Lauterach’a bekliyoruz.\n\n🕚 11:00–22:00 · Çarşamba kapalı\n📍 Karl-Höll-Straße 2a, 6923 Lauterach\n📞 0660 808 67 08\n📲 @tandir.restaurant\n\nAnzeige",
+   "etiket": "tandir.restaurant",
+   "reels_video": "reklam/tandir-video/tandir-firin-reels.mp4",
+   "reels_kapak": "reklam/tandir-video/tandir-firin-kapak.jpg",
+   "story_video": "reklam/tandir-video/tandir-firin-story.mp4"
   }
  ]
 }
