@@ -1,15 +1,5 @@
 [
  {
-  "link": "https://havadis.at/haber/avusturya-yollarinda-tehlike-buyuyor-165-can-kaybi-h56753.html",
-  "baslik": "Avusturya Yollarında Tehlike Büyüyor: 165 Can Kaybı",
-  "tur": "gorsel",
-  "zaman": "2026-11-14T06:06:11+00:00",
-  "facebook": "133738750106746_1809369557668154",
-  "instagram": "18179379292443872",
-  "instagram_story": "18410484265166068",
-  "facebook_story": "1174713951554368"
- },
- {
   "link": "https://havadis.at/haber/dunya-diyabet-gununde-alarm-erken-teshis-hayat-kurtariyor-h56774.html",
   "baslik": "Dünya Diyabet Günü’nde Alarm: Erken Teşhis Hayat Kurtarıyor",
   "tur": "gorsel",
@@ -5013,5 +5003,16 @@
   "zaman": "2026-12-07T13:04:21+00:00",
   "facebook": "133738750106746_1839103118028131",
   "instagram_hata": "Graph API hatası 400: {\"error\":{\"message\":\"Media ID is not available\",\"code\":9007,\"type\":\"OAuthException\",\"error_subcode\":2207027,\"is_transient\":false,\"error_user_msg\":\"Die Medien können noch nicht veröffentlicht werden. Bitte warte noch einen Moment.\",\"error_user_title\":\"Kann nicht veröffentlicht w"
+ },
+ {
+  "link": "https://havadis.at/haber/devlet-eliyle-parti-propagandasina-son-h57318.html",
+  "baslik": "Devlet eliyle parti propagandasına son",
+  "tur": "video",
+  "zaman": "2026-12-07T13:19:03+00:00",
+  "facebook_reel": "1777014350632219",
+  "instagram_reel": "17984281935139646",
+  "instagram_story": "18109481852647089",
+  "facebook_story": "2457251579000471",
+  "youtube": "fjqYAazAUK0"
  }
 ]
