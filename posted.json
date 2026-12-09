@@ -1,15 +1,5 @@
 [
  {
-  "link": "https://havadis.at/haber/gunes-bulut-ve-sis-vorarlbergde-pazar-havas-h56807.html",
-  "baslik": "Güneş, Bulut ve Sis: Vorarlberg'de Pazar Havas",
-  "tur": "gorsel",
-  "zaman": "2026-11-15T11:34:31+00:00",
-  "facebook": "133738750106746_1811032037501906",
-  "instagram": "18077754503766092",
-  "instagram_story": "18136650037790116",
-  "facebook_story": "895709310236374"
- },
- {
   "link": "https://havadis.at/haber/trafikte-kulaklik-tehlikesine-dikkat-h56815.html",
   "baslik": "Trafikte Kulaklık Tehlikesine Dikkat!",
   "tur": "video",
@@ -5014,5 +5004,13 @@
   "instagram_hata": "Graph API hatası 400: {\"error\":{\"message\":\"Media ID is not available\",\"code\":9007,\"type\":\"OAuthException\",\"error_subcode\":2207027,\"is_transient\":false,\"error_user_msg\":\"Die Medien können noch nicht veröffentlicht werden. Bitte warte noch einen Moment.\",\"error_user_title\":\"Kann nicht veröffentlicht w",
   "instagram_story": "18108325973373527",
   "facebook_story": "1960762868633178"
+ },
+ {
+  "link": "https://havadis.at/haber/volkswagende-alarm-100-bin-istihdam-tehlikede-h57376.html",
+  "baslik": "Volkswagen’de alarm: 100 bin istihdam tehlikede",
+  "tur": "gorsel",
+  "zaman": "2026-12-09T17:04:10+00:00",
+  "facebook": "133738750106746_1842005711071205",
+  "instagram": "18123063878112030"
  }
 ]
