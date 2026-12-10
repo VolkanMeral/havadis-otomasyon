@@ -651,5 +651,18 @@
    "instagram": "18120720677019258",
    "facebook": "1756826509440990"
   }
+ },
+ "ruyahome-2026-12-10": {
+  "reels": {
+   "zaman": "2026-12-10T18:45:00+00:00",
+   "facebook": "1805048897273282",
+   "instagram_hata": "Graph API hatası 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+  },
+  "story": {
+   "zaman": "2026-12-10T18:45:00+00:00",
+   "yukleme": "1843333650938411",
+   "instagram": "17914918785598531",
+   "facebook": "1866010811207244"
+  }
  }
 }
