@@ -1,37 +1,5 @@
 [
  {
-  "baslik": "Robotlar çalışırsa insanlar nasıl geçinecek?",
-  "link": "https://havadis.at/haber/robotlar-calisirsa-insanlar-nasil-gecinecek-h57056.html",
-  "ozet": "Yapay zekâ ve robot teknolojilerindeki hızlı gelişim, çalışma hayatının geleceğini tartışmaya açtı. Uzmanlar, mesleklerin dönüşümünün yanı sıra gelir dağılımı ve toplumsal yaşamın da köklü değişikliklere uğrayabileceğine dikkat çekiyor.",
-  "kategori": "Teknoloji/Bilim",
-  "resim": "https://havadis.at/uploads/2026/11/25/155211_mensch-und-roboter-im-dialog-der-zukunft.jpg",
-  "tarih": "2026-11-25T15:50:00+02:00"
- },
- {
-  "baslik": "İsviçre’de ölümcül kazaya ilişkin yeni ayrıntılar açıklandı",
-  "link": "https://havadis.at/haber/isvicrede-olumcul-kazaya-iliskin-yeni-ayrintilar-aciklandi-h57057.html",
-  "ozet": "İsviçre’nin St. Gallen kantonunda üç aracın karıştığı zincirleme kazada ağır yaralanan 43 yaşındaki kadın, kaldırıldığı hastanede hayatını kaybetti. Polis, kazaya ilişkin yeni ayrıntıları açıkladı.",
-  "kategori": "Isviçre",
-  "resim": "https://havadis.at/uploads/2026/11/25/155603_oberbueren_2d-1280x892.jpg",
-  "tarih": "2026-11-25T15:55:00+02:00"
- },
- {
-  "baslik": "Akciğer kanserinde yeni umut",
-  "link": "https://havadis.at/haber/akciger-kanserinde-yeni-umut-h57058.html",
-  "ozet": "Avusturya’da her yıl binlerce kişinin hayatını kaybetmesine neden olan akciğer kanserine karşı erken teşhis çalışmaları hız kazanıyor. Viyana’daki Floridsdorf Kliniği’nde kullanılmaya başlanan Avusturya’nın ilk bronkoskopi robotu, kanser şüphesi bulunan dokulardan milimetrik hassasiyetle örnek alınmasını sağlıyor.",
-  "kategori": "Sağlık",
-  "resim": "https://havadis.at/uploads/2026/11/25/160220_robotergestutzte-lungendiagnostik.jpg",
-  "tarih": "2026-11-25T15:59:00+02:00"
- },
- {
-  "baslik": "Dilencilik Yasak, Ancak İhlaller Devam Ediyor",
-  "link": "https://havadis.at/haber/dilencilik-yasak-ancak-ihlaller-devam-ediyor-h57059.html",
-  "ozet": "Bregenz Noel Pazarı’nda yıllardır yürürlükte olan dilencilik yasağına rağmen zaman zaman ihlaller yaşanıyor. Ziyaretçi ve esnafın görüşleri farklılık gösterirken, organizatörler güvenlik önlemlerini artırdı.",
-  "kategori": "Vorarlberg",
-  "resim": "https://havadis.at/uploads/2026/11/25/160711_weihnachtsmarkt-zwischen-verbot-und-hoffnung.jpg",
-  "tarih": "2026-11-25T16:04:00+02:00"
- },
- {
   "baslik": "HTL Bregenz Eğitim Müfredatını Yeniliyor",
   "link": "https://havadis.at/haber/htl-bregenz-egitim-mufredatini-yeniliyor-h57060.html",
   "ozet": "HTL Bregenz, 2027/28 eğitim öğretim yılından itibaren makine mühendisliği ve elektroteknik bölümlerinde yeni müfredata geçmeye hazırlanıyor. Öğrencilere robotik, otomasyon ve modern üretim teknolojileri alanlarında daha fazla uygulamalı eğitim imkânı sunulacak.",
@@ -2638,5 +2606,13 @@
   "kategori": "Vorarlberg",
   "resim": "https://havadis.at/uploads/2026/12/10/142356_parkgebuhren-im-vorarlberger-skigebiet.jpg",
   "tarih": "2026-12-10T14:22:00+02:00"
+ },
+ {
+  "baslik": "Viyana Büyükelçiliğinden önemli uyarı: Emekli aylığınız kesilebilir!",
+  "link": "https://havadis.at/haber/viyana-buyukelciliginden-onemli-uyari-emekli-ayliginiz-kesilebilir-h57385.html",
+  "ozet": "T.C. Viyana Büyükelçiliği Çalışma ve Sosyal Güvenlik Müşaviri Mahmut Musa Karabulutlu, yurt dışı borçlanması ve Türkiye’de emeklilik konusunda önemli açıklamalarda bulundu. Mavi Kart sahiplerinin haklarından Avusturya’da tam zamanlı çalışma şartlarına, borçlanma bedellerinin iadesinden yıl sonunda yapılan aceleci yönlendirmelere kadar birçok konuya açıklık getiren Karabulutlu, vatandaşları olası mağduriyetlere karşı uyardı.",
+  "kategori": "Avusturya",
+  "resim": "https://havadis.at/uploads/2026/12/10/143551_ekran-resmi-2026-12-10-14.00.17.jpg",
+  "tarih": "2026-12-10T14:26:00+02:00"
  }
 ]
