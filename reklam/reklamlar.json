@@ -1463,6 +1463,96 @@
    "reels_video": "reklam/tandir-video/tandir-firin-reels.mp4",
    "reels_kapak": "reklam/tandir-video/tandir-firin-kapak.jpg",
    "story_video": "reklam/tandir-video/tandir-firin-story.mp4"
+  },
+  {
+   "id": "gul-2026-12-10",
+   "firma": "Gül Süpermarket Rankweil",
+   "tarih": "2026-12-10",
+   "saat": "09:00",
+   "turler": [
+    "gonderi",
+    "story"
+   ],
+   "gorseller": [
+    "reklam/gul4/01-et.jpg",
+    "reklam/gul4/02-icecek.jpg",
+    "reklam/gul4/03-cay.jpg",
+    "reklam/gul4/04-atistirmalik.jpg",
+    "reklam/gul4/05-bakliyat-pirinc.jpg",
+    "reklam/gul4/06-zeytin-peynir-sucuk.jpg",
+    "reklam/gul4/07-yag-salca.jpg",
+    "reklam/gul4/08-temizlik.jpg",
+    "reklam/gul4/09-kisisel-bakim.jpg",
+    "reklam/gul4/10-meyve-yesillik.jpg"
+   ],
+   "metin": "🛒 Gül Süpermarket Rankweil’de MEGA Angebot!\n\n10–12 Aralık tarihleri arasında helal et ve tavuk, çay, zeytin, peynir, sucuk, bakliyat, pirinç, yağ, salça, atıştırmalık, meyve-sebze ve temizlik ürünlerinde kaçırılmayacak fiyatlar. Tüm ürünler için kaydırın 👉\n\n🍗 Tavuk göğsü 5,99 €/kg\n🥩 Dana kıyma 9,99 €/kg · Kemikli ön kol 9,99 €/kg\n🍵 Dem Dem Ceylon çay 1 kg 5,99 €\n🍊 Mandalina ve portakal 1,99 €/kg\n🌿 Nane, kişniş, dereotu, maydanoz 0,99 €/demet\n\n📅 Kampanya: 10.12.–12.12.2026\n🕗 Pzt–Cum 08:00–19:00 · Cmt 08:00–18:00 · Pazar ve tatil 10:00–12:00\n📍 Stiegstraße 65, 6830 Rankweil\n📲 @gul.marketrankweil\n\nAnzeige",
+   "etiket": "gul.marketrankweil",
+   "story_gorsel": "reklam/gul4/00-genel-indirim.jpg",
+   "story": {
+    "baslik": "MEGA Angebot",
+    "alt": "10.–12.12. · Rankweil"
+   },
+   "story_video": "reklam/gul4/story-video.mp4"
+  },
+  {
+   "id": "gul-2026-12-11",
+   "firma": "Gül Süpermarket Rankweil",
+   "tarih": "2026-12-11",
+   "saat": "09:00",
+   "turler": [
+    "gonderi",
+    "story"
+   ],
+   "gorseller": [
+    "reklam/gul4/01-et.jpg",
+    "reklam/gul4/02-icecek.jpg",
+    "reklam/gul4/03-cay.jpg",
+    "reklam/gul4/04-atistirmalik.jpg",
+    "reklam/gul4/05-bakliyat-pirinc.jpg",
+    "reklam/gul4/06-zeytin-peynir-sucuk.jpg",
+    "reklam/gul4/07-yag-salca.jpg",
+    "reklam/gul4/08-temizlik.jpg",
+    "reklam/gul4/09-kisisel-bakim.jpg",
+    "reklam/gul4/10-meyve-yesillik.jpg"
+   ],
+   "metin": "🛒 Gül Süpermarket Rankweil’de MEGA Angebot!\n\n10–12 Aralık tarihleri arasında helal et ve tavuk, çay, zeytin, peynir, sucuk, bakliyat, pirinç, yağ, salça, atıştırmalık, meyve-sebze ve temizlik ürünlerinde kaçırılmayacak fiyatlar. Tüm ürünler için kaydırın 👉\n\n🍗 Tavuk göğsü 5,99 €/kg\n🥩 Dana kıyma 9,99 €/kg · Kemikli ön kol 9,99 €/kg\n🍵 Dem Dem Ceylon çay 1 kg 5,99 €\n🍊 Mandalina ve portakal 1,99 €/kg\n🌿 Nane, kişniş, dereotu, maydanoz 0,99 €/demet\n\n📅 Kampanya: 10.12.–12.12.2026\n🕗 Pzt–Cum 08:00–19:00 · Cmt 08:00–18:00 · Pazar ve tatil 10:00–12:00\n📍 Stiegstraße 65, 6830 Rankweil\n📲 @gul.marketrankweil\n\nAnzeige",
+   "etiket": "gul.marketrankweil",
+   "story_gorsel": "reklam/gul4/00-genel-indirim.jpg",
+   "story": {
+    "baslik": "MEGA Angebot",
+    "alt": "10.–12.12. · Rankweil"
+   },
+   "story_video": "reklam/gul4/story-video.mp4"
+  },
+  {
+   "id": "gul-2026-12-12",
+   "firma": "Gül Süpermarket Rankweil",
+   "tarih": "2026-12-12",
+   "saat": "09:00",
+   "turler": [
+    "gonderi",
+    "story"
+   ],
+   "gorseller": [
+    "reklam/gul4/01-et.jpg",
+    "reklam/gul4/02-icecek.jpg",
+    "reklam/gul4/03-cay.jpg",
+    "reklam/gul4/04-atistirmalik.jpg",
+    "reklam/gul4/05-bakliyat-pirinc.jpg",
+    "reklam/gul4/06-zeytin-peynir-sucuk.jpg",
+    "reklam/gul4/07-yag-salca.jpg",
+    "reklam/gul4/08-temizlik.jpg",
+    "reklam/gul4/09-kisisel-bakim.jpg",
+    "reklam/gul4/10-meyve-yesillik.jpg"
+   ],
+   "metin": "🛒 Gül Süpermarket Rankweil’de MEGA Angebot!\n\n10–12 Aralık tarihleri arasında helal et ve tavuk, çay, zeytin, peynir, sucuk, bakliyat, pirinç, yağ, salça, atıştırmalık, meyve-sebze ve temizlik ürünlerinde kaçırılmayacak fiyatlar. Tüm ürünler için kaydırın 👉\n\n🍗 Tavuk göğsü 5,99 €/kg\n🥩 Dana kıyma 9,99 €/kg · Kemikli ön kol 9,99 €/kg\n🍵 Dem Dem Ceylon çay 1 kg 5,99 €\n🍊 Mandalina ve portakal 1,99 €/kg\n🌿 Nane, kişniş, dereotu, maydanoz 0,99 €/demet\n\n📅 Kampanya: 10.12.–12.12.2026\n🕗 Pzt–Cum 08:00–19:00 · Cmt 08:00–18:00 · Pazar ve tatil 10:00–12:00\n📍 Stiegstraße 65, 6830 Rankweil\n📲 @gul.marketrankweil\n\nAnzeige",
+   "etiket": "gul.marketrankweil",
+   "story_gorsel": "reklam/gul4/00-genel-indirim.jpg",
+   "story": {
+    "baslik": "MEGA Angebot",
+    "alt": "10.–12.12. · Rankweil"
+   },
+   "story_video": "reklam/gul4/story-video.mp4"
   }
  ]
 }
