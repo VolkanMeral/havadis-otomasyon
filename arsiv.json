@@ -1,21 +1,5 @@
 [
  {
-  "baslik": "ID Austria’da yeni dönem: Bankacılık işlemleri kolaylaşacak",
-  "link": "https://havadis.at/haber/id-austriada-yeni-donem-bankacilik-islemleri-kolaylasacak-h57088.html",
-  "ozet": "Avusturya’da dijital kimlik sistemi ID Austria’nın bankacılık alanındaki kullanımının genişletilmesi planlanıyor. Bankada kimlik doğrulamadan vekâlet vermeye kadar birçok işlem cep telefonu üzerinden yapılabilecek.",
-  "kategori": "Avusturya",
-  "resim": "https://havadis.at/uploads/2026/11/26/150908_id-austria_-identitt-besttigt.jpg",
-  "tarih": "2026-11-26T15:07:00+02:00"
- },
- {
-  "baslik": "Viyana’da 2027 Zamları Belli Oldu",
-  "link": "https://havadis.at/haber/viyanada-2027-zamlari-belli-oldu-h57089.html",
-  "ozet": "Viyana’da 1 Ocak 2027’den itibaren su, kanalizasyon, çöp toplama ve toplu taşıma ücretleri artacak. Belediye yeni bir vergi veya ek ücret planlamadığını açıklarken, mevcut tarifelere otomatik enflasyon zammı uygulanacak.",
-  "kategori": "Avusturya",
-  "resim": "https://havadis.at/uploads/2026/11/26/151555_steigende-kosten-in-wien.jpg",
-  "tarih": "2026-11-26T15:13:00+02:00"
- },
- {
   "baslik": "Polis bu İki Şüpheliyi Arıyor",
   "link": "https://havadis.at/haber/polis-bu-iki-supheliyi-ariyor-h57090.html",
   "ozet": "Viyana’da 86 yaşındaki bir kadın, evinin kapısında saldırıya uğrayarak yere düşürüldü. Binlerce Euro nakit paranın bulunduğu çantayı çalan iki şüphelinin yakalanması için polis, güvenlik kamerası görüntülerini yayımladı.",
@@ -2518,5 +2502,29 @@
   "kategori": "Vorarlberg",
   "resim": "https://havadis.at/uploads/2026/12/11/140127_dramatische-spurensuche-vor-dem-gerichtshof.jpg",
   "tarih": "2026-12-11T13:59:00+02:00"
+ },
+ {
+  "baslik": "Avusturya’da askerlik uzadı, gözler şimdi Zivildienst’te",
+  "link": "https://havadis.at/haber/avusturyada-askerlik-uzadi-gozler-simdi-zivildienstte-h57402.html",
+  "ozet": "Avusturya Parlamentosu, zorunlu askerlik süresinin 6 aydan 9 aya çıkarılmasını onayladı. Vorarlberg Askerî Komutanı Georg Dialer, düzenlemeyi memnuniyetle karşılarken askerlik yerine yapılan sivil hizmetin (Zivildienst) de uzatılması gerektiğini savundu.",
+  "kategori": "Avusturya",
+  "resim": "https://havadis.at/uploads/2026/12/11/140358_3208887_bigpicture_1245053_amtsantritt-dialer.jpg",
+  "tarih": "2026-12-11T14:03:00+02:00"
+ },
+ {
+  "baslik": "Vorarlberg’de çığ alarmı: Tehlike seviyesi 4’e yükseldi",
+  "link": "https://havadis.at/haber/vorarlbergde-cig-alarmi-tehlike-seviyesi-4e-yukseldi-h57403.html",
+  "ozet": "Vorarlberg’in yüksek kesimlerinde yoğun kar yağışı ve fırtına nedeniyle çığ tehlikesi beş kademeli ölçekte 4’üncü seviyeye yükseldi. Cuma akşamına kadar bazı bölgelerde 60 santimetreyi aşan yeni kar yağışı beklenirken uzmanlar, güvenli kayak pistlerinin dışına çıkılmaması konusunda uyardı.",
+  "kategori": "Vorarlberg",
+  "resim": "https://havadis.at/uploads/2026/12/11/140920_lawinenwarnschild-im-schneesturm.jpg",
+  "tarih": "2026-12-11T14:07:00+02:00"
+ },
+ {
+  "baslik": "Friedrichshafen’den Paris’e direkt uçuş",
+  "link": "https://havadis.at/haber/friedrichshafenden-parise-direkt-ucus-h57404.html",
+  "ozet": "Vorarlberg ve Bodensee bölgesinde yaşayanlar için yeni bir uçuş alternatifi geliyor. Friedrichshafen Havalimanı’ndan 1 Nisan 2027 itibarıyla Paris’e haftada beş gün direkt uçuş düzenlenmesi planlanıyor. Biletler 14 Aralık Pazartesi günü satışa sunulacak.",
+  "kategori": "Almanya",
+  "resim": "https://havadis.at/uploads/2026/12/11/141325_von-friedrichshafen-nach-paris.jpg",
+  "tarih": "2026-12-11T14:11:00+02:00"
  }
 ]
