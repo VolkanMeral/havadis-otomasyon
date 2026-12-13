@@ -1,13 +1,5 @@
 [
  {
-  "link": "https://havadis.at/haber/friedrichshafendan-dort-yeni-ucus-noktasi-h56894.html",
-  "baslik": "Friedrichshafen’dan Dört Yeni Uçuş Noktası",
-  "tur": "gorsel",
-  "zaman": "2026-11-19T15:05:57+00:00",
-  "facebook": "133738750106746_1817003403571436",
-  "instagram": "18260450338308206"
- },
- {
   "link": "https://havadis.at/haber/avusturyada-kadinlardan-is-birakma-cagrisi-h56893.html",
   "baslik": "Avusturya’da Kadınlardan İş Bırakma Çağrısı",
   "tur": "gorsel",
@@ -5012,5 +5004,14 @@
   "instagram_story": "18032097425867826",
   "facebook_story": "1720686039520164",
   "youtube": "kMgJLItJTww"
+ },
+ {
+  "link": "https://havadis.at/haber/almanyada-korkunc-olay-3-ve-5-yasindaki-iki-cocuk-olu-bulundu-h57450.html",
+  "baslik": "Almanya’da korkunç olay: 3 ve 5 yaşındaki iki çocuk ölü bulundu",
+  "tur": "video",
+  "zaman": "2026-12-13T19:56:01+00:00",
+  "facebook_reel": "2734971863609945",
+  "instagram_reel": "17966322402000223",
+  "youtube": "52nE3_NGWxo"
  }
 ]
