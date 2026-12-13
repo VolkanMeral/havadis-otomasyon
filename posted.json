@@ -1,16 +1,5 @@
 [
  {
-  "link": "https://havadis.at/haber/avusturyada-saglik-islemleri-cep-telefonundan-yapilabilecek-h56903.html",
-  "baslik": "Avusturya’da Sağlık İşlemleri Cep Telefonundan Yapılabilecek",
-  "tur": "video",
-  "zaman": "2026-11-19T10:21:27+00:00",
-  "facebook_reel": "1498040785545070",
-  "instagram_reel": "18442593670195079",
-  "instagram_story": "18088167488333733",
-  "facebook_story": "2570456350110682",
-  "youtube": "12FKoqODBMo"
- },
- {
   "link": "https://havadis.at/haber/avusturyada-420-bin-calisani-ilgilendiren-grev-ihtimali-h56902.html",
   "baslik": "Avusturya’da 420 Bin Çalışanı İlgilendiren Grev İhtimali!",
   "tur": "gorsel",
@@ -5009,5 +4998,15 @@
   "instagram_hata": "Graph API hatası 400: {\"error\":{\"message\":\"Media ID is not available\",\"code\":9007,\"type\":\"OAuthException\",\"error_subcode\":2207027,\"is_transient\":false,\"error_user_msg\":\"Die Medien können noch nicht veröffentlicht werden. Bitte warte noch einen Moment.\",\"error_user_title\":\"Kann nicht veröffentlicht w",
   "instagram_story": "18382624459242730",
   "facebook_story": "3284427308417279"
+ },
+ {
+  "link": "https://havadis.at/haber/vorarlbergden-isvicre-ve-almanyaya-aktarmasiz-tren-seferleri-basladi-h57434.html",
+  "baslik": "Vorarlberg’den İsviçre ve Almanya’ya aktarmasız tren seferleri başladı",
+  "tur": "gorsel",
+  "zaman": "2026-12-13T11:34:29+00:00",
+  "facebook": "133738750106746_1846804430591333",
+  "instagram": "18243770032319401",
+  "instagram_story": "18119768012113776",
+  "facebook_story": "1746534073574802"
  }
 ]
