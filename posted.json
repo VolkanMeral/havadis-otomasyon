@@ -1,15 +1,5 @@
 [
  {
-  "link": "https://havadis.at/haber/avusturyada-2027de-maas-kesintileri-degisiyor-kimler-daha-fazla-odeyecek-h56891.html",
-  "baslik": "Avusturya’da 2027’de Maaş Kesintileri Değişiyor: Kimler Daha Fazla Ödeyecek?",
-  "tur": "gorsel",
-  "zaman": "2026-11-19T17:06:23+00:00",
-  "facebook": "133738750106746_1817183236886786",
-  "instagram": "18103388921539861",
-  "instagram_story": "18650649895021730",
-  "facebook_story": "1473152031548062"
- },
- {
   "link": "https://havadis.at/haber/avusturyada-demiryolu-calisanlarina-385-saatlik-calisma-haftasi-geliyor-h56889.html",
   "baslik": "Avusturya’da Demiryolu Çalışanlarına 38,5 Saatlik Çalışma Haftası Geliyor",
   "tur": "gorsel",
@@ -5011,5 +5001,15 @@
   "instagram_story_hata": "Graph API hatası 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
   "facebook_story": "1213027401395740",
   "youtube": "XUbn_paKT7c"
+ },
+ {
+  "link": "https://havadis.at/haber/dornbirnde-yapilmayacak-okula-39-milyon-euro-harcandi-h57451.html",
+  "baslik": "Dornbirn’de yapılmayacak okula 3,9 milyon Euro harcandı",
+  "tur": "gorsel",
+  "zaman": "2026-12-14T08:34:41+00:00",
+  "facebook": "133738750106746_1847836563821453",
+  "instagram_hata": "Graph API hatası 400: {\"error\":{\"message\":\"Media ID is not available\",\"code\":9007,\"type\":\"OAuthException\",\"error_subcode\":2207027,\"is_transient\":false,\"error_user_msg\":\"Die Medien können noch nicht veröffentlicht werden. Bitte warte noch einen Moment.\",\"error_user_title\":\"Kann nicht veröffentlicht w",
+  "instagram_story": "18065053325552055",
+  "facebook_story": "1379325180900337"
  }
 ]
