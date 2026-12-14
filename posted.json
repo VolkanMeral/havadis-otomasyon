@@ -1,16 +1,5 @@
 [
  {
-  "link": "https://havadis.at/haber/arlbergde-yogun-kar-yagisi-bekleniyor-kar-kalinligi-1-metreyi-bulabilir-h56892.html",
-  "baslik": "Arlberg’de Yoğun Kar Yağışı Bekleniyor: Kar Kalınlığı 1 Metreyi Bulabilir",
-  "tur": "video",
-  "zaman": "2026-11-19T16:19:24+00:00",
-  "facebook_reel": "1823547202295131",
-  "instagram_reel": "18109781230970165",
-  "instagram_story": "17996011731053046",
-  "facebook_story": "1659121845587685",
-  "youtube": "lN037OCs0Zk"
- },
- {
   "link": "https://havadis.at/haber/avusturyada-2027de-maas-kesintileri-degisiyor-kimler-daha-fazla-odeyecek-h56891.html",
   "baslik": "Avusturya’da 2027’de Maaş Kesintileri Değişiyor: Kimler Daha Fazla Ödeyecek?",
   "tur": "gorsel",
@@ -5011,5 +5000,16 @@
   "zaman": "2026-12-13T21:20:39+00:00",
   "facebook": "133738750106746_1847383973866712",
   "instagram": "17973717857963899"
+ },
+ {
+  "link": "https://havadis.at/haber/dedikodu-ve-fitnenin-modern-hli-h57442.html",
+  "baslik": "Dedikodu ve fitnenin modern hâli",
+  "tur": "video",
+  "zaman": "2026-12-14T06:18:42+00:00",
+  "facebook_reel": "1583645347131912",
+  "instagram_reel_hata": "Graph API hatası 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+  "instagram_story_hata": "Graph API hatası 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+  "facebook_story": "1213027401395740",
+  "youtube": "XUbn_paKT7c"
  }
 ]
