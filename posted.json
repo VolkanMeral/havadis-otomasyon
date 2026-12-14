@@ -1,15 +1,5 @@
 [
  {
-  "link": "https://havadis.at/haber/avusturyada-vergi-iadesi-icin-son-tarih-yuzlerce-euro-geri-alabilirsiniz-h56929.html",
-  "baslik": "Avusturya'da Vergi İadesi İçin Son Tarih: Yüzlerce Euro Geri Alabilirsiniz",
-  "tur": "gorsel",
-  "zaman": "2026-11-20T10:05:41+00:00",
-  "facebook": "133738750106746_1818066766798433",
-  "instagram": "17960378355271093",
-  "instagram_story_hata": "Graph API hatası 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-  "facebook_story": "1491701676212762"
- },
- {
   "link": "https://havadis.at/haber/cinde-sac-dokulmesine-karsi-umut-veren-bulus-gercekten-sac-cikariyor-mu-h56930.html",
   "baslik": "“Çin'de Saç Dökülmesine Karşı Umut Veren Buluş: Gerçekten Saç Çıkarıyor mu?”",
   "tur": "video",
@@ -5013,5 +5003,15 @@
   "instagram_story": "18100009460263576",
   "facebook_story": "1768153404939577",
   "youtube": "h9kA53Pv_zU"
+ },
+ {
+  "link": "https://havadis.at/haber/avusturyada-439-bin-calisani-ilgilendiren-maas-pazarliginda-besinci-tur-h57459.html",
+  "baslik": "Avusturya’da 439 bin çalışanı ilgilendiren maaş pazarlığında beşinci tur",
+  "tur": "gorsel",
+  "zaman": "2026-12-14T13:05:16+00:00",
+  "facebook": "133738750106746_1848109983794111",
+  "instagram": "17878240146636957",
+  "instagram_story": "18086672543347841",
+  "facebook_story": "29678289051805600"
  }
 ]
