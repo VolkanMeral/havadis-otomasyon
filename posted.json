@@ -1,15 +1,5 @@
 [
  {
-  "link": "https://havadis.at/haber/avusturyada-polis-ve-ovpli-siyasetci-hakkinda-nazi-sorusturmasi-h56963.html",
-  "baslik": "Avusturya'da Polis ve ÖVP'li Siyasetçi Hakkında Nazi Soruşturması",
-  "tur": "gorsel",
-  "zaman": "2026-11-22T20:04:59+00:00",
-  "facebook": "133738750106746_1821025266502583",
-  "instagram_hata": "Graph API hatası 400: {\"error\":{\"message\":\"Media ID is not available\",\"code\":9007,\"type\":\"OAuthException\",\"error_subcode\":2207027,\"is_transient\":false,\"error_user_msg\":\"Die Medien können noch nicht veröffentlicht werden. Bitte warte noch einen Moment.\",\"error_user_title\":\"Kann nicht veröffentlicht w",
-  "instagram_story": "18111606137251118",
-  "facebook_story": "1099577493070901"
- },
- {
   "link": "https://havadis.at/haber/lustenauun-yeni-koprusu-uc-belediyeyi-ayaga-kaldirdi-h56983.html",
   "baslik": "Lustenau'un Yeni Köprüsü Üç Belediyeyi Ayağa Kaldırdı",
   "tur": "gorsel",
@@ -5001,5 +4991,16 @@
   "instagram": "18009614652044461",
   "instagram_story": "18192990304423233",
   "facebook_story": "2487308472105443"
+ },
+ {
+  "link": "https://havadis.at/haber/avusturyada-cezaevleri-kapasitesini-asti-h57505.html",
+  "baslik": "Avusturya’da cezaevleri kapasitesini aştı",
+  "tur": "video",
+  "zaman": "2026-12-17T16:20:08+00:00",
+  "facebook_reel": "1464905502460176",
+  "instagram_reel": "17923997307522405",
+  "instagram_story": "17971744056240702",
+  "facebook_story": "1180453131203714",
+  "youtube": "pVi7bxcrBwI"
  }
 ]
