@@ -1,15 +1,5 @@
 [
  {
-  "link": "https://havadis.at/haber/90-bin-it-calisanina-zam-pazarligi-cikmaza-girdi-h57017.html",
-  "baslik": "90 Bin IT Çalışanına Zam Pazarlığı Çıkmaza Girdi",
-  "tur": "gorsel",
-  "zaman": "2026-11-23T17:09:11+00:00",
-  "facebook": "133738750106746_1822032786401831",
-  "instagram": "18125116405932467",
-  "instagram_story": "18119942720520127",
-  "facebook_story": "2655985561585327"
- },
- {
   "link": "https://havadis.at/haber/rankweilde-psikiyatri-yatislari-yuzde-277-artti-h57015.html",
   "baslik": "Rankweil'de Psikiyatri Yatışları Yüzde 27,7 Arttı",
   "tur": "gorsel",
@@ -4997,5 +4987,13 @@
   "instagram_hata": "Graph API hatası 400: {\"error\":{\"message\":\"Media ID is not available\",\"code\":9007,\"type\":\"OAuthException\",\"error_subcode\":2207027,\"is_transient\":false,\"error_user_msg\":\"Die Medien können noch nicht veröffentlicht werden. Bitte warte noch einen Moment.\",\"error_user_title\":\"Kann nicht veröffentlicht w",
   "instagram_story": "17970216675227526",
   "facebook_story": "1189946153527151"
+ },
+ {
+  "link": "https://havadis.at/haber/isvicrede-silahli-saldiri-bir-olu-h57533.html",
+  "baslik": "İsviçre’de silahlı saldırı: Bir ölü",
+  "tur": "gorsel",
+  "zaman": "2026-12-18T18:04:18+00:00",
+  "facebook": "133738750106746_1853162473288862",
+  "instagram": "17984132817137466"
  }
 ]
