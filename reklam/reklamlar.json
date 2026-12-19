@@ -1636,7 +1636,7 @@
    "id": "ruyahome-2026-12-06-ig-telafi",
    "firma": "Rüya Home",
    "tarih": "2026-12-19",
-   "saat": "19:45",
+   "saat": "13:15",
    "gorseller": [
     "reklam/ruyahome/rh3-kapak.jpg"
    ],
@@ -1648,13 +1648,14 @@
    "reels_kapak": "reklam/ruyahome/rh3-kapak.jpg",
    "platformlar": [
     "instagram"
-   ]
+   ],
+   "hemen": true
   },
   {
    "id": "ruyahome-2026-12-10-ig-telafi",
    "firma": "Rüya Home",
-   "tarih": "2026-12-20",
-   "saat": "11:45",
+   "tarih": "2026-12-19",
+   "saat": "13:15",
    "gorseller": [
     "reklam/ruyahome/rh2-kapak.jpg"
    ],
@@ -1666,7 +1667,8 @@
    "reels_kapak": "reklam/ruyahome/rh2-kapak.jpg",
    "platformlar": [
     "instagram"
-   ]
+   ],
+   "hemen": true
   }
  ]
 }
