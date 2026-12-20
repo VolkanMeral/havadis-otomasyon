@@ -1,16 +1,5 @@
 [
  {
-  "link": "https://havadis.at/haber/turkiyede-sert-mesajlar-veren-avusturya-kendi-iklim-yasasini-cikaramiyor-h57042.html",
-  "baslik": "Türkiye’de Sert Mesajlar Veren Avusturya, Kendi İklim Yasasını Çıkaramıyor",
-  "tur": "video",
-  "zaman": "2026-11-24T16:20:09+00:00",
-  "facebook_reel": "1393878395952128",
-  "instagram_reel": "18060313094570522",
-  "instagram_story": "17997807441117932",
-  "facebook_story": "1835876644201079",
-  "youtube": "Iq2iy5Q5zVY"
- },
- {
   "link": "https://havadis.at/haber/viyanada-hastalik-izinleri-artti-bir-haftada-74-bin-vaka-h57040.html",
   "baslik": "Viyana’da Hastalık İzinleri Arttı: Bir Haftada 74 Bin Vaka",
   "tur": "gorsel",
@@ -4997,5 +4986,15 @@
   "instagram": "18586715062076692",
   "instagram_story_hata": "Graph API hatası 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
   "facebook_story": "1106573859064732"
+ },
+ {
+  "link": "https://havadis.at/haber/bregenzerwaldda-feci-kaza-3u-agir-5-yarali-h57568.html",
+  "baslik": "Bregenzerwald’da feci kaza: 3’ü ağır 5 yaralı",
+  "tur": "gorsel",
+  "zaman": "2026-12-20T13:35:16+00:00",
+  "facebook": "133738750106746_1855315863073523",
+  "instagram": "18027345245722571",
+  "instagram_story": "18141290719632551",
+  "facebook_story": "2156159461661087"
  }
 ]
