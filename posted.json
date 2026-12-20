@@ -1,15 +1,5 @@
 [
  {
-  "link": "https://havadis.at/haber/avusturyada-kumar-yasasi-degisiyor-yeni-donem-2027de-h57043.html",
-  "baslik": "Avusturya’da Kumar Yasası Değişiyor: Yeni Dönem 2027’de",
-  "tur": "gorsel",
-  "zaman": "2026-11-24T16:05:53+00:00",
-  "facebook": "133738750106746_1823150106290099",
-  "instagram": "18117473141127978",
-  "instagram_story": "17953731531349554",
-  "facebook_story": "1831108721370777"
- },
- {
   "link": "https://havadis.at/haber/turkiyede-sert-mesajlar-veren-avusturya-kendi-iklim-yasasini-cikaramiyor-h57042.html",
   "baslik": "Türkiye’de Sert Mesajlar Veren Avusturya, Kendi İklim Yasasını Çıkaramıyor",
   "tur": "video",
@@ -4997,5 +4987,15 @@
   "instagram_story": "18132639334908780",
   "facebook_story": "1174945658612643",
   "youtube": "fJXJtX7O08I"
+ },
+ {
+  "link": "https://havadis.at/haber/a14te-alkollu-surucu-dehseti-h57570.html",
+  "baslik": "A14’te alkollü sürücü dehşeti",
+  "tur": "gorsel",
+  "zaman": "2026-12-20T12:45:51+00:00",
+  "facebook": "133738750106746_1855268239744952",
+  "instagram": "18586715062076692",
+  "instagram_story_hata": "Graph API hatası 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+  "facebook_story": "1106573859064732"
  }
 ]
