@@ -1753,6 +1753,35 @@
     "baslik": "Süper Angebot",
     "alt": "22.–24.12. · Rankweil"
    }
+  },
+  {
+   "id": "gul-2026-12-21",
+   "firma": "Gül Süpermarket Rankweil",
+   "tarih": "2026-12-21",
+   "saat": "20:40",
+   "turler": [
+    "gonderi",
+    "story"
+   ],
+   "gorseller": [
+    "reklam/gul6/01-et-sucuk.jpg",
+    "reklam/gul6/02-meyve-yesillik.jpg",
+    "reklam/gul6/03-peynir-yogurt.jpg",
+    "reklam/gul6/04-pirinc-bulgur.jpg",
+    "reklam/gul6/05-mercimek-salca.jpg",
+    "reklam/gul6/06-cay-gazoz.jpg",
+    "reklam/gul6/07-temizlik-bakim.jpg",
+    "reklam/gul6/08-genel-indirim.jpg"
+   ],
+   "metin": "🛒 Gül Süpermarket Rankweil’de Süper Angebot!\n\n22–24 Aralık tarihleri arasında helal et ve tavuk, sucuk, peynir, yoğurt, pirinç, bulgur, mercimek, salça, çay, meyve-sebze ve temizlik ürünlerinde kaçırılmayacak fiyatlar. Tüm ürünler için kaydırın 👉\n\n🍗 Tavuk göğsü 5,99 €/kg\n🥩 Dana kıyma 9,99 €/kg · Dana boyun 12,99 €/kg\n🧀 Yeşilova Krembeyaz peynir 800 g 2,99 €\n🍵 Dem Dem Ceylon çay 1 kg 5,99 €\n🍊 Portakal ve mandalina 1,99 €/kg\n\n📅 Kampanya: 22.12.–24.12.2026\n🕗 Pzt–Cum 08:00–19:00 · Cmt 08:00–18:00 · Pazar ve tatil 10:00–12:00\n📍 Stiegstraße 65, 6830 Rankweil\n📲 @gul.marketrankweil\n\nAnzeige",
+   "etiket": "gul.marketrankweil",
+   "story_gorsel": "reklam/gul6/08-genel-indirim.jpg",
+   "story_tam": true,
+   "story": {
+    "baslik": "Süper Angebot",
+    "alt": "22.–24.12. · Rankweil"
+   },
+   "hemen": true
   }
  ]
 }
