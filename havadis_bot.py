@@ -287,6 +287,67 @@ def _haber_kimligi(link):
     return m.group(1) if m else (link or "").rstrip("/").split("havadis.at")[-1]
 
 
+def haber_sayfadan(link):
+    """Elle gönderilen haberi RSS'e hiç uğramadan doğrudan haberin kendi sayfasından okur
+    (RSS koruma sayfasına takıldığında elle paylaşımlar gecikmesin diye)."""
+    import time
+    basliklar = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) "
+                               "Chrome/130.0 Safari/537.36", "Accept": "*/*",
+                 "Accept-Language": "tr-TR,tr;q=0.9,de;q=0.8"}
+    sayfa = ""
+    for deneme in range(6):
+        try:
+            sayfa = HTTP.get(link, timeout=30, headers=basliklar).content.decode("utf-8", errors="replace")
+        except Exception as hata:
+            log("Haber sayfası alınamadı:", hata)
+        if "og:title" in sayfa or "<h1" in sayfa:
+            break
+        time.sleep(6)
+    if not ("og:title" in sayfa or "<h1" in sayfa):
+        raise RssEngeli("Haber sayfası da koruma sayfasına takıldı")
+
+    def meta(ad):
+        m = (re.search(r'<meta[^>]+(?:property|name)=["\']' + re.escape(ad) + r'["\'][^>]*content="([^"]*)"', sayfa, re.I)
+             or re.search(r'<meta[^>]+content="([^"]*)"[^>]*(?:property|name)=["\']' + re.escape(ad) + r'["\']', sayfa, re.I))
+        return html.unescape(m.group(1)).strip() if m else ""
+
+    def duz(x):
+        return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", x or ""))).strip()
+
+    h1 = re.search(r"<h1\b[^>]*>(.*?)</h1>", sayfa, re.S | re.I)
+    baslik = duz(h1.group(1)) if h1 else ""
+    if not baslik:
+        baslik = re.split(r"\s+[-|–]\s+Havadis", meta("og:title"))[0].strip()
+    # Kategori: önce sayfa içi gezinti (breadcrumb), sonra article:section, sonra arşiv
+    kategori = meta("article:section")
+    i = sayfa.lower().find("breadcrumb")
+    bolge = sayfa[i:i + 4000] if i >= 0 else ""
+    if not kategori and h1:
+        # başlıktan hemen önceki son kategori linki (menüdeki linkler değil)
+        bolge = bolge or sayfa[max(0, h1.start() - 6000):h1.start()]
+    kat_linkleri = re.findall(r'<a[^>]+href="[^"]*/kategori/haber/\d+/[^"]*"[^>]*>(.*?)</a>', bolge, re.S | re.I)
+    kat_linkleri = [duz(k) for k in kat_linkleri if duz(k)]
+    if not kategori and kat_linkleri:
+        kategori = kat_linkleri[-1]
+    if not kategori:
+        kimlik = _haber_kimligi(link)
+        for a in arsiv_oku():
+            if _haber_kimligi(a.get("link")) == kimlik:
+                kategori = a.get("kategori") or ""
+    resim = meta("og:image")
+    if not resim:
+        m = re.search(r'(https?://[^"\']+/uploads/[^"\']+bigpicture[^"\']+\.(?:jpe?g|png|webp))', sayfa, re.I)
+        resim = m.group(1) if m else ""
+    paragraflar = [duz(x) for x in re.findall(r"<p\b[^>]*>(.*?)</p>", sayfa, re.S | re.I)]
+    paragraflar = [x for x in paragraflar if len(x) > 60 and "©" not in x]
+    ozet = meta("og:description") or meta("description") or " ".join(paragraflar[:2])
+    if not baslik or not resim:
+        raise RuntimeError(f"Haber sayfasından başlık/fotoğraf okunamadı: {link}")
+    print(f"::notice title=Haber sayfadan alındı::{baslik} | {kategori or 'kategori yok'}", flush=True)
+    return {"baslik": baslik, "link": link.replace("://www.", "://"), "ozet": ozet,
+            "kategori": kategori or "Haber", "resim": resim, "tarih": dt.datetime.now(dt.timezone.utc)}
+
+
 def haber_sec(haberler, paylasilanlar):
     linkler = {p["link"] for p in paylasilanlar}
     if ONCELIKLI_LINK:
@@ -687,7 +748,17 @@ def main():
         log("Bu saat video paylaşım saati değil.")
         return 0
     paylasilanlar = durum_oku()
-    haber = haber_sec(haberleri_getir(), paylasilanlar)
+    haber = None
+    if ONCELIKLI_LINK and os.getenv("RSS_ONCE") != "1":
+        # Elle gönderilen haber: RSS'i beklemeden doğrudan haber sayfasından
+        if _haber_kimligi(ONCELIKLI_LINK) in {_haber_kimligi(p["link"]) for p in paylasilanlar}:
+            raise RuntimeError(f"Bu haber zaten paylaşılmış: {ONCELIKLI_LINK}")
+        try:
+            haber = haber_sayfadan(ONCELIKLI_LINK)
+        except Exception as hata:
+            print(f"::warning title=Haber sayfası okunamadı, RSS deneniyor::{type(hata).__name__}: {str(hata)[:200]}", flush=True)
+    if not haber:
+        haber = haber_sec(haberleri_getir(), paylasilanlar)
     if not haber:
         log("Paylaşılacak yeni haber yok.")
         return 0
