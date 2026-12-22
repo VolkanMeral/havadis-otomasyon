@@ -705,14 +705,46 @@ def facebook_story(video):
     return son.get("post_id") or bas["video_id"]
 
 
+def ig_yayinla(kap_id, beklemeler=(10, 20, 30, 45, 60)):
+    """Hazır medya kabını yayınlar. Meta bazen kap hazır (FINISHED) dediği halde "Media ID is not available"
+    (9007) döndürür; bu durumda ve geçici sunucu hatalarında bekleyip AYNI kabı yeniden dener.
+    Bir kap yalnızca bir kez yayınlanabildiği için aynı gönderi iki kez çıkmaz."""
+    for bekle in (*beklemeler, None):
+        try:
+            r = HTTP.post(graph(f"{IG_USER_ID}/media_publish"),
+                          data={"creation_id": kap_id, "access_token": PAGE_TOKEN}, timeout=60)
+        except requests.RequestException as e:
+            hata, gecici = f"Bağlantı hatası: {type(e).__name__}", True
+        else:
+            if r.status_code < 400:
+                return r.json()["id"]
+            hata = f"Graph API hatası {r.status_code}: {r.text}"
+            try:
+                kod = r.json().get("error", {}).get("code")
+            except ValueError:
+                kod = None
+            gecici = r.status_code >= 500 or kod in (1, 2, 9007)
+        # Yanıt hatalı gelse de gönderi yayınlanmış olabilir: yeniden denemeden önce kabın durumuna bak
+        try:
+            durum = HTTP.get(graph(kap_id), params={"fields": "status_code", "access_token": PAGE_TOKEN},
+                             timeout=30).json().get("status_code")
+        except (requests.RequestException, ValueError):
+            durum = None
+        if durum == "PUBLISHED":
+            log("Instagram: gönderi yayında (yanıt hatalı gelmişti).")
+            return f"kap:{kap_id}"
+        if not gecici or bekle is None:
+            raise RuntimeError(hata)
+        log(f"Instagram yayınlama başarısız, {bekle} sn sonra yeniden denenecek:", hata[:160])
+        time.sleep(bekle)
+
+
 def instagram_paylas(gorsel_url, metin):
     kap = kontrol(HTTP.post(graph(f"{IG_USER_ID}/media"),
                             data={"image_url": gorsel_url, "caption": metin, "access_token": PAGE_TOKEN},
                             timeout=60))
     ig_bekle(kap["id"])
-    yayin = kontrol(HTTP.post(graph(f"{IG_USER_ID}/media_publish"),
-                              data={"creation_id": kap["id"], "access_token": PAGE_TOKEN}, timeout=60))
-    return yayin["id"]
+    return ig_yayinla(kap["id"])
 
 
 # ---------------------------------------------------------------- Ana akış
