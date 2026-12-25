@@ -1,15 +1,5 @@
 [
  {
-  "link": "https://havadis.at/haber/bregenz-tren-istasyonu-tarihe-karisiyor-h57193.html",
-  "baslik": "Bregenz Tren İstasyonu tarihe karışıyor",
-  "tur": "gorsel",
-  "zaman": "2026-12-01T06:08:59+00:00",
-  "facebook": "133738750106746_1831285562143220",
-  "instagram": "18082695284404875",
-  "instagram_story": "17898003552615826",
-  "facebook_story": "1025658373199933"
- },
- {
   "link": "https://havadis.at/haber/avusturyada-2027-zamlari-alim-gucu-dusecek-h57192.html",
   "baslik": "Avusturya’da 2027 zamları: Alım gücü düşecek",
   "tur": "gorsel",
@@ -4979,5 +4969,14 @@
   "instagram": "17925862269544854",
   "instagram_story": "18113224595623937",
   "facebook_story": "2343401993173309"
+ },
+ {
+  "link": "https://havadis.at/haber/tibbin-henuz-cozemedigi-hastaliklar-h57699.html",
+  "baslik": "Tıbbın Henüz Çözemediği Hastalıklar",
+  "tur": "video",
+  "zaman": "2026-12-25T13:18:20+00:00",
+  "facebook_reel": "2289803904915361",
+  "instagram_reel": "18106049240393972",
+  "youtube": "NsqeQYHmEkg"
  }
 ]
