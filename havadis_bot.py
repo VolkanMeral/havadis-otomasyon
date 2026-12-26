@@ -991,6 +991,11 @@ def yeni_haber_var_mi():
     elif CALISMA_TURU == "ozet":
         haberleri_getir()
         haber = {"baslik": "haftalık özet videosu"} if (ELLE or viyana_saati() == 11) else None
+    elif ONCELIKLI_LINK and os.getenv("RSS_ONCE") != "1":
+        # Elle gönderilen haber RSS'e bakmadan sayfadan okunacak: kontrolde RSS'e takılma
+        if _haber_kimligi(ONCELIKLI_LINK) in {_haber_kimligi(p["link"]) for p in durum_oku()}:
+            raise RuntimeError(f"Bu haber zaten paylaşılmış: {ONCELIKLI_LINK}")
+        haber = {"baslik": ONCELIKLI_LINK}
     else:
         haber = haber_sec(haberleri_getir(), durum_oku()) if video_saati_mi() else None
     log("Yeni haber:", haber["baslik"] if haber else "yok (ya da video saati değil)")
