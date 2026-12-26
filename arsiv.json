@@ -1,29 +1,5 @@
 [
  {
-  "baslik": "Vorarlberg’de çığ alarmı: Tehlike seviyesi 4’e yükseldi",
-  "link": "https://havadis.at/haber/vorarlbergde-cig-alarmi-tehlike-seviyesi-4e-yukseldi-h57403.html",
-  "ozet": "Vorarlberg’in yüksek kesimlerinde yoğun kar yağışı ve fırtına nedeniyle çığ tehlikesi beş kademeli ölçekte 4’üncü seviyeye yükseldi. Cuma akşamına kadar bazı bölgelerde 60 santimetreyi aşan yeni kar yağışı beklenirken uzmanlar, güvenli kayak pistlerinin dışına çıkılmaması konusunda uyardı.",
-  "kategori": "Vorarlberg",
-  "resim": "https://havadis.at/uploads/2026/12/11/140920_lawinenwarnschild-im-schneesturm.jpg",
-  "tarih": "2026-12-11T14:07:00+02:00"
- },
- {
-  "baslik": "Friedrichshafen’den Paris’e direkt uçuş",
-  "link": "https://havadis.at/haber/friedrichshafenden-parise-direkt-ucus-h57404.html",
-  "ozet": "Vorarlberg ve Bodensee bölgesinde yaşayanlar için yeni bir uçuş alternatifi geliyor. Friedrichshafen Havalimanı’ndan 1 Nisan 2027 itibarıyla Paris’e haftada beş gün direkt uçuş düzenlenmesi planlanıyor. Biletler 14 Aralık Pazartesi günü satışa sunulacak.",
-  "kategori": "Almanya",
-  "resim": "https://havadis.at/uploads/2026/12/11/141325_von-friedrichshafen-nach-paris.jpg",
-  "tarih": "2026-12-11T14:11:00+02:00"
- },
- {
-  "baslik": "Eleştiriler sonuç verdi: Vorarlberg’de ulaşım tarifeleri değişiyor",
-  "link": "https://havadis.at/haber/elestiriler-sonuc-verdi-vorarlbergde-ulasim-tarifeleri-degisiyor-h57405.html",
-  "ozet": "Yeni toplu taşıma tarifelerine yönelik yoğun eleştirilerin ardından Vorarlberg Ulaşım Birliği (VVV) geri adım attı. 1 Şubat 2027’den itibaren dokuz bölgesel tarife alanının tamamı genişletilecek ve birçok güzergâhta ulaşım daha ucuz hâle gelecek. Ayrıca İsviçre ve Almanya’ya yeni aktarmasız tren seferleri başlayacak.",
-  "kategori": "Vorarlberg",
-  "resim": "https://havadis.at/uploads/2026/12/11/141815_obb-zug-und-bus-vor-alpenkulisse.jpg",
-  "tarih": "2026-12-11T14:15:00+02:00"
- },
- {
   "baslik": "Tarihî belgeler dijital ortamda: Vorarlberg’in Nazi dönemi kayıtları erişime açıldı",
   "link": "https://havadis.at/haber/tarih-belgeler-dijital-ortamda-vorarlbergin-nazi-donemi-kayitlari-erisime-acildi-h57406.html",
   "ozet": "Nazi Almanyası’nın iktidar partisi NSDAP’ye ait üyelik kayıtlarının dijital ortamda erişime açılması, Vorarlberg’in karanlık geçmişini yeniden gündeme taşıdı. Tirol ve Vorarlberg bağlantılı yaklaşık 85 bin kişiye ilişkin kayıtlar bulunurken tarihçi Wolfgang Weber, yalnızca üyelik kartlarına bakılarak kişilerin geçmişi hakkında kesin hüküm verilmemesi gerektiğini vurguladı.",
@@ -2646,5 +2622,13 @@
   "kategori": "Avusturya",
   "resim": "https://havadis.at/uploads/2026/12/26/112538_turkische-kulturtage-in-hohenems.jpg",
   "tarih": "2026-12-26T11:31:00+02:00"
+ },
+ {
+  "baslik": "Avusturya’da Araç Kullanmak Pahalılaşıyor",
+  "link": "https://havadis.at/haber/avusturyada-arac-kullanmak-pahalilasiyor-h57733.html",
+  "ozet": "Avusturya’da 1 Ocak 2027 itibarıyla sürücüleri bir dizi zam ve vergi değişikliği bekliyor. Yeni otomobil alımından otoyol vinyetine, akaryakıttan şirket araçlarının vergilendirilmesine kadar birçok kalemde maliyetler artacak.",
+  "kategori": "Avusturya",
+  "resim": "https://havadis.at/uploads/2026/12/26/130448_auto-euro-2027-0100011.jpg",
+  "tarih": "2026-12-26T13:04:00+02:00"
  }
 ]
