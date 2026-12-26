@@ -304,6 +304,26 @@ def haber_sayfadan(link):
             break
         time.sleep(6)
     if not ("og:title" in sayfa or "<h1" in sayfa):
+        # Koruma sayfası JavaScript ile geçiliyor: gerçek tarayıcıyla aç, birkaç kez bekleyip yenile
+        try:
+            from playwright.sync_api import sync_playwright
+            with sync_playwright() as p:
+                t = p.chromium.launch()
+                sk = t.new_page(user_agent=basliklar["User-Agent"], locale="tr-TR")
+                for _ in range(6):
+                    try:
+                        sk.goto(link, wait_until="load", timeout=60000)
+                        sk.wait_for_timeout(7000)  # koruma sayfası 5 sn sonra kendini yeniler
+                        sayfa = sk.content()
+                    except Exception as hata:
+                        log("Tarayıcı denemesi:", hata)
+                    if "og:title" in sayfa or "<h1" in sayfa:
+                        print("::notice title=Haber sayfası::Koruma sayfası tarayıcıyla geçildi", flush=True)
+                        break
+                t.close()
+        except Exception as hata:
+            log("Tarayıcı açılamadı:", hata)
+    if not ("og:title" in sayfa or "<h1" in sayfa):
         raise RssEngeli("Haber sayfası da koruma sayfasına takıldı")
 
     def meta(ad):
