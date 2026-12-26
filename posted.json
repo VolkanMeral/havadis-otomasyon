@@ -1,15 +1,5 @@
 [
  {
-  "link": "https://havadis.at/haber/eggde-yangin-bir-kisi-yaralandi-h57199.html",
-  "baslik": "Egg’de yangın: Bir kişi yaralandı",
-  "tur": "gorsel",
-  "zaman": "2026-12-02T09:34:54+00:00",
-  "facebook": "133738750106746_1832634945341615",
-  "instagram": "18458129284124220",
-  "instagram_story": "18135337285843580",
-  "facebook_story": "1523983559552092"
- },
- {
   "link": "https://havadis.at/haber/ovpli-milletvekili-144-promil-alkollu-yakalandi-h57209.html",
   "baslik": "ÖVP’li milletvekili 1,44 promil alkollü yakalandı",
   "tur": "gorsel",
@@ -4960,5 +4950,16 @@
   "instagram": "18024549071953342",
   "instagram_story": "18099248795189213",
   "facebook_story": "4179620522174781"
+ },
+ {
+  "link": "https://havadis.at/haber/lustenauda-kaza-iki-cocuk-yaralandi-h57737.html",
+  "baslik": "Lustenau’da Kaza: İki Çocuk Yaralandı",
+  "tur": "video",
+  "zaman": "2026-12-26T19:18:14+00:00",
+  "facebook_reel": "1863708387890015",
+  "instagram_reel": "18130149496798816",
+  "instagram_story": "17971668521980498",
+  "facebook_story": "1116779991382129",
+  "youtube": "AtCFlPuzyZs"
  }
 ]
