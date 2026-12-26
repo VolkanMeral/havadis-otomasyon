@@ -1,15 +1,5 @@
 [
  {
-  "link": "https://havadis.at/haber/vorarlbergde-kus-gribi-riski-yukseldi-h57198.html",
-  "baslik": "Vorarlberg’de kuş gribi riski yükseldi",
-  "tur": "gorsel",
-  "zaman": "2026-12-02T10:34:56+00:00",
-  "facebook": "133738750106746_1832687692003007",
-  "instagram_hata": "Graph API hatası 400: {\"error\":{\"message\":\"Media ID is not available\",\"code\":9007,\"type\":\"OAuthException\",\"error_subcode\":2207027,\"is_transient\":false,\"error_user_msg\":\"Die Medien können noch nicht veröffentlicht werden. Bitte warte noch einen Moment.\",\"error_user_title\":\"Kann nicht veröffentlicht w",
-  "instagram_story": "18098534864263808",
-  "facebook_story": "1168621725701477"
- },
- {
   "link": "https://havadis.at/haber/a1-calisanlari-greve-gidiyor-viyanada-yollar-kapanacak-h57203.html",
   "baslik": "A1 çalışanları greve gidiyor: Viyana’da yollar kapanacak",
   "tur": "gorsel",
@@ -4960,5 +4950,15 @@
   "instagram": "18145804798528861",
   "instagram_story": "17981084667176494",
   "facebook_story": "1705824264319187"
+ },
+ {
+  "link": "https://havadis.at/haber/viyanada-aile-tartismasi-operasyona-donustu-h57722.html",
+  "baslik": "Viyana’da Aile Tartışması Operasyona Dönüştü",
+  "tur": "gorsel",
+  "zaman": "2026-12-26T21:42:07+00:00",
+  "facebook": "133738750106746_1862925132312596",
+  "instagram": "18120713030014177",
+  "instagram_story": "18360592231267387",
+  "facebook_story": "1639406941200762"
  }
 ]
