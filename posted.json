@@ -1,15 +1,5 @@
 [
  {
-  "link": "https://havadis.at/haber/a1-calisanlari-greve-gidiyor-viyanada-yollar-kapanacak-h57203.html",
-  "baslik": "A1 çalışanları greve gidiyor: Viyana’da yollar kapanacak",
-  "tur": "gorsel",
-  "zaman": "2026-12-02T11:05:13+00:00",
-  "facebook": "133738750106746_1832713208667122",
-  "instagram": "18105116486359704",
-  "instagram_story": "17954615304055533",
-  "facebook_story": "1473389811667628"
- },
- {
   "link": "https://havadis.at/haber/bludenzde-is-kazasi-isci-45-metreden-dustu-h57196.html",
   "baslik": "Bludenz’de iş kazası: İşçi 4,5 metreden düştü",
   "tur": "gorsel",
@@ -4960,5 +4950,14 @@
   "instagram": "18120713030014177",
   "instagram_story": "18360592231267387",
   "facebook_story": "1639406941200762"
+ },
+ {
+  "link": "https://havadis.at/haber/microsofttan-eski-bilgisayarlara-kisitlama-h57720.html",
+  "baslik": "Microsoft’tan Eski Bilgisayarlara Kısıtlama",
+  "tur": "video",
+  "zaman": "2026-12-27T07:18:15+00:00",
+  "facebook_reel": "1492154205661034",
+  "instagram_reel": "17979920739189726",
+  "youtube": "viOpi2idV3I"
  }
 ]
