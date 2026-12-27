@@ -1901,6 +1901,47 @@
     "baslik": "Süper Angebot",
     "alt": "28.–31.12. · Rankweil"
    }
+  },
+  {
+   "firma": "Çiğköftem Dornbirn / Feldkirch",
+   "turler": [
+    "gonderi",
+    "story"
+   ],
+   "gorseller": [
+    "reklam/cigkoftem/silvester-paket-afis.jpg"
+   ],
+   "metin": "🎆 Yılbaşı sofranız Çiğköftem’den!\n\nÇiğköftem Dornbirn ve Feldkirch’in Silvester-Paket 2027’si sadece 30,00 €:\n\n🥙 1 kg çiğköfte (40 adet)\n🍯 500 g baklava\n🥛 4 ayran\n🥗 2 sebze tabağı + 4 lavaş\n🥫 2 sos\n\n🎁 Her pakete hediye:\n✈️ 100 € SAGA Tour seyahat çeki\n📱 14,90 € SAGA Telekommunikation aksesuar çeki\n\n⏳ Yoğunluk nedeniyle siparişlerinizi şimdiden vermenizi rica ediyoruz. Teslim tarihi: 31.12.2026\n\n📞 Dornbirn: 0660 781 85 55\n📞 Feldkirch: 0660 201 43 02\n\n🇦🇹 Silvester-Paket um nur 30 € – inkl. 100 € SAGA Reisegutschein und 14,90 € Zubehör-Gutschein. Wegen hoher Nachfrage bitte jetzt vorbestellen!\n\nAnzeige",
+   "story_gorsel": "reklam/cigkoftem/silvester-paket-afis.jpg",
+   "story_tam": true,
+   "story": {
+    "baslik": "Silvester-Paket",
+    "alt": "30 € · Dornbirn & Feldkirch"
+   },
+   "id": "cigkoftem-2026-12-27",
+   "tarih": "2026-12-27",
+   "saat": "20:10",
+   "hemen": true
+  },
+  {
+   "firma": "Çiğköftem Dornbirn / Feldkirch",
+   "turler": [
+    "gonderi",
+    "story"
+   ],
+   "gorseller": [
+    "reklam/cigkoftem/silvester-paket-afis.jpg"
+   ],
+   "metin": "🎆 Yılbaşı sofranız Çiğköftem’den!\n\nÇiğköftem Dornbirn ve Feldkirch’in Silvester-Paket 2027’si sadece 30,00 €:\n\n🥙 1 kg çiğköfte (40 adet)\n🍯 500 g baklava\n🥛 4 ayran\n🥗 2 sebze tabağı + 4 lavaş\n🥫 2 sos\n\n🎁 Her pakete hediye:\n✈️ 100 € SAGA Tour seyahat çeki\n📱 14,90 € SAGA Telekommunikation aksesuar çeki\n\n⏳ Yoğunluk nedeniyle siparişlerinizi şimdiden vermenizi rica ediyoruz. Teslim tarihi: 31.12.2026\n\n📞 Dornbirn: 0660 781 85 55\n📞 Feldkirch: 0660 201 43 02\n\n🇦🇹 Silvester-Paket um nur 30 € – inkl. 100 € SAGA Reisegutschein und 14,90 € Zubehör-Gutschein. Wegen hoher Nachfrage bitte jetzt vorbestellen!\n\nAnzeige",
+   "story_gorsel": "reklam/cigkoftem/silvester-paket-afis.jpg",
+   "story_tam": true,
+   "story": {
+    "baslik": "Silvester-Paket",
+    "alt": "30 € · Dornbirn & Feldkirch"
+   },
+   "id": "cigkoftem-2026-12-28",
+   "tarih": "2026-12-28",
+   "saat": "19:00"
   }
  ]
 }
