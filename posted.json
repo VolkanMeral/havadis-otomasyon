@@ -1,15 +1,5 @@
 [
  {
-  "link": "https://havadis.at/haber/avusturyada-67-yasinda-emeklilik-yeniden-gundemde-h57258.html",
-  "baslik": "Avusturya’da 67 yaşında emeklilik yeniden gündemde",
-  "tur": "gorsel",
-  "zaman": "2026-12-04T08:04:30+00:00",
-  "facebook": "133738750106746_1835000728438370",
-  "instagram": "18028379621928732",
-  "instagram_story": "18380108617300633",
-  "facebook_story": "1104653519243656"
- },
- {
   "link": "https://havadis.at/haber/bilim-insanlarindan-dikkat-ceken-kesif-h57257.html",
   "baslik": "Bilim insanlarından dikkat çeken keşif",
   "tur": "gorsel",
@@ -4943,5 +4933,15 @@
   "zaman": "2026-12-28T14:04:03+00:00",
   "facebook": "133738750106746_1865032632101846",
   "instagram": "17990480646068006"
+ },
+ {
+  "link": "https://havadis.at/haber/vorarlbergin-2026daki-guzel-haberleri-h57802.html",
+  "baslik": "Vorarlberg’in 2026’daki güzel haberleri",
+  "tur": "gorsel",
+  "zaman": "2026-12-28T14:34:53+00:00",
+  "facebook": "133738750106746_1865070292098080",
+  "instagram": "17983534533172765",
+  "instagram_story_hata": "Graph API hatası 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+  "facebook_story": "1113430525042028"
  }
 ]
