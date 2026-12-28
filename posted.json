@@ -1,13 +1,5 @@
 [
  {
-  "link": "https://havadis.at/haber/bilim-insanlarindan-dikkat-ceken-kesif-h57257.html",
-  "baslik": "Bilim insanlarından dikkat çeken keşif",
-  "tur": "gorsel",
-  "zaman": "2026-12-04T08:56:27+00:00",
-  "facebook": "133738750106746_1835041645100945",
-  "instagram_hata": "Graph API hatası 400: {\"error\":{\"message\":\"Media ID is not available\",\"code\":9007,\"type\":\"OAuthException\",\"error_subcode\":2207027,\"is_transient\":false,\"error_user_msg\":\"Die Medien können noch nicht veröffentlicht werden. Bitte warte noch einen Moment.\",\"error_user_title\":\"Kann nicht veröffentlicht w"
- },
- {
   "link": "https://havadis.at/haber/almanyada-7-ton-opioid-ele-gecirildi-h57256.html",
   "baslik": "Almanya’da 7 ton Opioid ele geçirildi",
   "tur": "video",
@@ -4943,5 +4935,13 @@
   "instagram": "17983534533172765",
   "instagram_story_hata": "Graph API hatası 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
   "facebook_story": "1113430525042028"
+ },
+ {
+  "link": "https://havadis.at/haber/turk-tren-gorevlisine-saldiri-h57792.html",
+  "baslik": "Türk tren görevlisine saldırı",
+  "tur": "gorsel",
+  "zaman": "2026-12-28T15:04:30+00:00",
+  "facebook": "133738750106746_1865114398760336",
+  "instagram": "18003560925051509"
  }
 ]
