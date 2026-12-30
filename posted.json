@@ -1,15 +1,5 @@
 [
  {
-  "link": "https://havadis.at/haber/golmda-kayak-kazasi-polis-aileyi-ariyor-h57320.html",
-  "baslik": "Golm’da kayak kazası: Polis aileyi arıyor",
-  "tur": "gorsel",
-  "zaman": "2026-12-07T10:35:29+00:00",
-  "facebook": "133738750106746_1838955164709593",
-  "instagram": "18035933264864422",
-  "instagram_story": "17999927061029354",
-  "facebook_story": "2194985144559943"
- },
- {
   "link": "https://havadis.at/haber/ergun-lumali-mercedeste-tarihi-uzlasmanin-mimari-h57326.html",
   "baslik": "Ergün Lümali: Mercedes’te tarihi uzlaşmanın mimarı",
   "tur": "gorsel",
@@ -4921,5 +4911,14 @@
   "zaman": "2026-12-30T18:03:53+00:00",
   "facebook": "133738750106746_1867667958504980",
   "instagram": "18137200909701711"
+ },
+ {
+  "link": "https://havadis.at/haber/bozoglundan-44-yil-sonra-istifa-h57858.html",
+  "baslik": "Bozoğlu’ndan 44 yıl sonra istifa",
+  "tur": "video",
+  "zaman": "2026-12-30T18:18:32+00:00",
+  "facebook_reel": "3093522264332868",
+  "instagram_reel": "18149771308741464",
+  "youtube": "yjXFtITsk_0"
  }
 ]
