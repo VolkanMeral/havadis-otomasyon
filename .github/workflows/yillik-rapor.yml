@@ -1,0 +1,40 @@
+name: Yıllık rapor (sadece okuma)
+
+on:
+  workflow_dispatch:
+    inputs:
+      yil:
+        description: "Yıl"
+        default: "2026"
+
+permissions:
+  contents: write
+
+jobs:
+  rapor:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      YIL: ${{ inputs.yil }}
+      META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
+      META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+      YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+      YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python yillik_rapor.py
+      - name: Kaydet
+        run: |
+          git config user.name "havadis-bot"
+          git config user.email "bot@havadis.at"
+          git add rapor/yillik_*.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Yıllık rapor"
+          for i in 1 2 3 4 5; do git push && exit 0; git pull --rebase -q; sleep 3; done
+          exit 1
