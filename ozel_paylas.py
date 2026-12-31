@@ -15,6 +15,8 @@ kapak = os.path.join(klasor, "kapak.jpg")
 kapak = kapak if os.path.exists(kapak) else None
 yb = os.path.join(klasor, "youtube_baslik.txt")
 yt_baslik = open(yb, encoding="utf-8").read().strip() if os.path.exists(yb) else metin.split("\n")[0]
+ye = os.path.join(klasor, "youtube_etiket.txt")
+yt_etiket = open(ye, encoding="utf-8").read().strip().split(",") if os.path.exists(ye) else ["havadis", "haber"]
 sonuc, hata = {}, False
 _eski = os.path.join(klasor, "sonuc.json")
 if os.path.exists(_eski):
@@ -46,7 +48,7 @@ for p in platformlar:
             sonuc[p] = bot.facebook_reel(video, metin, kapak)
         elif p == "youtube":
             import youtube
-            sonuc[p] = youtube.yukle(video, yt_baslik, metin, ["havadis", "Almanya", "Merz", "haber"])
+            sonuc[p] = youtube.yukle(video, yt_baslik, metin, yt_etiket)
         print(f"{p}: paylaşıldı ({sonuc[p]})")
     except Exception as e:
         hata = True
