@@ -28,16 +28,11 @@ for p in platformlar:
                 ig_video = os.path.join(klasor, "video_ig.mp4")
                 sonuc[p] = bot.instagram_video(ig_video if os.path.exists(ig_video) else video, "REELS", metin)
             except Exception as e:
-                # Yedek yol: Facebook'a yüklenmiş aynı videonun adresiyle (video_url) paylaş
-                eski = {}
-                if os.path.exists(os.path.join(klasor, "sonuc.json")):
-                    eski = json.load(open(os.path.join(klasor, "sonuc.json")))
-                fb_id = sonuc.get("facebook") or eski.get("facebook")
-                if not fb_id or str(fb_id).startswith("HATA"):
-                    raise
-                print("Instagram doğrudan yükleme başarısız, Facebook video adresiyle deneniyor:", e)
-                src = bot.kontrol(bot.HTTP.get(bot.graph(str(fb_id)), timeout=60,
-                                               params={"fields": "source", "access_token": bot.PAGE_TOKEN}))["source"]
+                # Yedek yol: Instagram videoyu depodaki herkese açık adresinden kendisi indirsin (video_url)
+                print("Instagram doğrudan yükleme başarısız, herkese açık video adresiyle deneniyor:", e)
+                dosya = "video_ig.mp4" if os.path.exists(ig_video) else "video.mp4"
+                depo = os.getenv("GITHUB_REPOSITORY", "VolkanMeral/havadis-otomasyon")
+                src = f"https://raw.githubusercontent.com/{depo}/main/ozel/{sys.argv[1]}/{dosya}"
                 kap = bot.kontrol(bot.HTTP.post(bot.graph(f"{bot.IG_USER_ID}/media"), timeout=60, data={
                     "media_type": "REELS", "video_url": src, "caption": metin, "share_to_feed": "true",
                     "thumb_offset": "3000", "access_token": bot.PAGE_TOKEN}))
