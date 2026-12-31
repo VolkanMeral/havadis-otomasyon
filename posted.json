@@ -1,13 +1,5 @@
 [
  {
-  "link": "https://havadis.at/haber/almanyada-her-iki-trenden-biri-gecikiyor-h57323.html",
-  "baslik": "Almanya’da her iki trenden biri gecikiyor",
-  "tur": "gorsel",
-  "zaman": "2026-12-07T13:04:21+00:00",
-  "facebook": "133738750106746_1839103118028131",
-  "instagram_hata": "Graph API hatası 400: {\"error\":{\"message\":\"Media ID is not available\",\"code\":9007,\"type\":\"OAuthException\",\"error_subcode\":2207027,\"is_transient\":false,\"error_user_msg\":\"Die Medien können noch nicht veröffentlicht werden. Bitte warte noch einen Moment.\",\"error_user_title\":\"Kann nicht veröffentlicht w"
- },
- {
   "link": "https://havadis.at/haber/devlet-eliyle-parti-propagandasina-son-h57318.html",
   "baslik": "Devlet eliyle parti propagandasına son",
   "tur": "video",
@@ -4920,5 +4912,15 @@
   "instagram": "18125602165970359",
   "instagram_story": "18137522422694061",
   "facebook_story": "41143731231909391"
+ },
+ {
+  "link": "https://havadis.at/haber/bir-gecede-4-milyon-gigabayt-h57871.html",
+  "baslik": "Bir Gecede 4 Milyon Gigabayt",
+  "tur": "gorsel",
+  "zaman": "2026-12-31T10:04:44+00:00",
+  "facebook": "133738750106746_1868406975097745",
+  "instagram": "17918289138596421",
+  "instagram_story": "18105899918419497",
+  "facebook_story": "1857545918726293"
  }
 ]
