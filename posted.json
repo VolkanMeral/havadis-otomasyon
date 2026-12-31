@@ -1,16 +1,5 @@
 [
  {
-  "link": "https://havadis.at/haber/avusturyada-kacak-havai-fisek-operasyonu-3-bini-askin-el-koyma-h57337.html",
-  "baslik": "Avusturya’da kaçak havai fişek operasyonu: 3 bini aşkın el koyma",
-  "tur": "video",
-  "zaman": "2026-12-08T07:19:10+00:00",
-  "facebook_reel": "2083205285969452",
-  "instagram_reel": "18347068738278469",
-  "instagram_story_hata": "Graph API hatası 500: {\"error\":{\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"code\":2,\"type\":\"OAuthException\",\"is_transient\":true,\"fbtrace_id\":\"AQoQgFngub1peTKyhaXE9fy\"}}",
-  "facebook_story": "2656913371492409",
-  "youtube": "egudC_0PylM"
- },
- {
   "link": "https://havadis.at/haber/avusturyada-buyuk-reform-anlasmasi-sagliktan-egitime-bircok-sey-degisecek-h57342.html",
   "baslik": "Avusturya’da büyük reform anlaşması: Sağlıktan eğitime birçok şey değişecek",
   "tur": "gorsel",
@@ -4918,5 +4907,14 @@
   "instagram": "18084497360409342",
   "instagram_story": "17995682192898310",
   "facebook_story": "1667876121188896"
+ },
+ {
+  "link": "https://havadis.at/haber/avrupanin-aradigi-7-kisi-h57901.html",
+  "baslik": "Avrupa’nın Aradığı 7 Kişi",
+  "tur": "video",
+  "zaman": "2026-12-31T19:18:53+00:00",
+  "facebook_reel": "30235947259343377",
+  "instagram_reel": "17965127730293904",
+  "youtube": "wI9M8gY7W18"
  }
 ]
