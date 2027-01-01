@@ -1,13 +1,5 @@
 [
  {
-  "link": "https://havadis.at/haber/porschede-hava-yastigi-alarmi-51-bin-arac-geri-cagriliyor-h57373.html",
-  "baslik": "Porsche’de hava yastığı alarmı: 51 bin araç geri çağrılıyor",
-  "tur": "gorsel",
-  "zaman": "2026-12-09T16:04:40+00:00",
-  "facebook": "133738750106746_1841942171077559",
-  "instagram": "18028126220922386"
- },
- {
   "link": "https://havadis.at/haber/lindauda-gumruk-alarmi-luks-araclar-ve-kacak-sigaralar-h57372.html",
   "baslik": "Lindau’da gümrük alarmı: Lüks araçlar ve kaçak sigaralar",
   "tur": "video",
@@ -4906,5 +4898,13 @@
   "instagram": "18115651121194244",
   "instagram_story": "18227927422342448",
   "facebook_story": "1743261340500891"
+ },
+ {
+  "link": "https://havadis.at/haber/bmw-ve-mercedesten-dev-geri-cagirma-h57912.html",
+  "baslik": "BMW ve Mercedes’ten Dev Geri Çağırma",
+  "tur": "gorsel",
+  "zaman": "2027-01-01T17:04:14+00:00",
+  "facebook": "133738750106746_1870153398256436",
+  "instagram": "18426268819085233"
  }
 ]
